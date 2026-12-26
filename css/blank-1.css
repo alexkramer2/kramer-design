@@ -1,0 +1,3378 @@
+/* Volt page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(144.9182 * var(--u));
+}
+
+.volt-smart-soccer-ball {
+  width: 37.0312%;
+  margin-top: calc(10.2954 * var(--u));
+  margin-left: calc(27.4488 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.volt-is-a-smart-soccer {
+  width: 47.1875%;
+  margin-top: calc(16.4917 * var(--u));
+  margin-left: calc(27.5733 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-08-04-at {
+  width: 8.1376%;
+  margin-top: calc(29.1968 * var(--u));
+  margin-left: calc(32.2327 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 2.031;
+}
+
+.screenshot-2026-08-04-at-2 {
+  width: 16.5271%;
+  margin-top: calc(34.0637 * var(--u));
+  margin-right: calc(32.2595 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.7692;
+}
+
+.prototype {
+  width: 12.5%;
+  margin-top: calc(47.9663 * var(--u));
+  margin-left: calc(30.2576 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.commercial {
+  width: 12.5%;
+  margin-top: calc(47.9663 * var(--u));
+  margin-right: calc(34.2737 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.problem {
+  width: 37.0312%;
+  margin-top: calc(54.8266 * var(--u));
+  margin-left: calc(27.4488 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.it-is-difficult-for-high {
+  width: 48.6719%;
+  margin-top: calc(59.8144 * var(--u));
+  margin-right: calc(23.8562 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.solution {
+  width: 37.0312%;
+  margin-top: calc(68.5223 * var(--u));
+  margin-left: calc(27.4731 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.create-a-smart-soccer-ball {
+  width: 48.6719%;
+  margin-top: calc(73.4271 * var(--u));
+  margin-right: calc(23.8306 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.immediate-feedback-and-stats-individual {
+  width: 48.6719%;
+  margin-top: calc(79.4544 * var(--u));
+  margin-right: calc(23.8562 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.video-volt {
+  width: 58.9896%;
+  margin-top: calc(96.0376 * var(--u));
+  margin-right: calc(13.0909 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.7825;
+}
+
+.section-2 .stage {
+  min-height: calc(315.7813 * var(--u));
+}
+
+.field-research {
+  width: 37.0312%;
+  margin-top: calc(8.6975 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.i-was-able-to-work {
+  width: 51.4844%;
+  margin-top: calc(14.7376 * var(--u));
+  margin-right: calc(21.4881 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.img-0144 {
+  width: 21.825%;
+  margin-top: calc(21.9702 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6928;
+}
+
+.practice-findings {
+  width: 37.0312%;
+  margin-top: calc(39.3531 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.lots-of-quickness-drills-about {
+  width: 49.2188%;
+  margin-top: calc(42.8626 * var(--u));
+  margin-right: calc(23.7524 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.interview-findings {
+  width: 37.0312%;
+  margin-top: calc(52.0581 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.i-interviewed-with-jordan-sophomore {
+  width: 51.4844%;
+  margin-top: calc(55.5188 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.drill-findings {
+  width: 37.0312%;
+  margin-top: calc(66.6675 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.the-ball-was-heavier-than {
+  width: 51.4844%;
+  margin-top: calc(70.1282 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.vector-356 {
+  width: 17.3188%;
+  margin-top: calc(80.9253 * var(--u));
+  margin-right: calc(21.4831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 1.0005;
+}
+
+.tony-58-years-old-soccer {
+  width: 23.8281%;
+  margin-top: calc(89.3604 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.background-and-context {
+  width: 25.3906%;
+  margin-top: calc(100.6128 * var(--u));
+  margin-left: calc(27.0313 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.he-is-not-very-good {
+  width: 25.3906%;
+  margin-top: calc(104.0735 * var(--u));
+  margin-left: calc(27.0313 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.pain-points-and-frustration {
+  width: 25.3906%;
+  margin-top: calc(115.3784 * var(--u));
+  margin-left: calc(27.0313 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.he-doesn-t-have-a {
+  width: 25.3906%;
+  margin-top: calc(118.8391 * var(--u));
+  margin-left: calc(27.0313 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.comparison {
+  width: 37.0312%;
+  margin-top: calc(129.7534 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.i-researched-three-different-smart {
+  width: 51.4844%;
+  margin-top: calc(135.7923 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.soccer-ball-1 {
+  width: 14.5203%;
+  margin-top: calc(145.4602 * var(--u));
+  margin-left: calc(25.2051 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.dribble-up {
+  width: 11.9421%;
+  margin-top: calc(162.8784 * var(--u));
+  margin-left: calc(26.4941 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.super-iball {
+  width: 13.5608%;
+  margin-top: calc(180.0757 * var(--u));
+  margin-left: calc(25.6836 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.adidas-trionda {
+  width: 25.3906%;
+  margin-top: calc(148.0347 * var(--u));
+  margin-right: calc(31.5613 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.this-ball-is-the-official {
+  width: 40.8594%;
+  margin-top: calc(151.4954 * var(--u));
+  margin-right: calc(16.0925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.adidas-trionda-2 {
+  width: 25.3906%;
+  margin-top: calc(3.1763 * var(--u));
+  margin-right: calc(31.5613 * var(--u));
+  align-self: center;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.user-persona {
+  width: 37.0312%;
+  margin-top: calc(10.3923 * var(--u));
+  margin-left: calc(27.0277 * var(--u));
+  align-self: start;
+  justify-self: start;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.he-would-like-an-app {
+  width: 25.3906%;
+  margin-top: calc(166.808 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.behavior-and-preferences {
+  width: 25.3906%;
+  margin-top: calc(148.5816 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.real-time-data-and-it {
+  width: 40.8594%;
+  margin-top: calc(199.3859 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.dribbleup {
+  width: 25.3906%;
+  margin-top: calc(228.5034 * var(--u));
+  margin-right: calc(31.5648 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.technology-with-a-mobile-app {
+  width: 40.8594%;
+  margin-top: calc(214.8548 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.super-iball-2 {
+  width: 25.3906%;
+  margin-top: calc(228.5034 * var(--u));
+  margin-right: calc(31.5648 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.small-tracking-sensor-suspended-in {
+  width: 40.8594%;
+  margin-top: calc(231.9641 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.dribbleup-2 {
+  width: 25.3906%;
+  margin-top: calc(163.5034 * var(--u));
+  margin-right: calc(31.5613 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.this-ball-is-the-most {
+  width: 40.8594%;
+  margin-top: calc(166.9641 * var(--u));
+  margin-right: calc(16.0925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.this-ball-is-the-official-2 {
+  width: 40.8594%;
+  margin-top: calc(199.3859 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.this-ball-is-the-first {
+  width: 40.8594%;
+  margin-top: calc(184.0735 * var(--u));
+  margin-right: calc(16.0925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.img-0138 {
+  width: 21.825%;
+  margin-top: calc(21.9702 * var(--u));
+  margin-right: calc(21.4881 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6928;
+}
+
+.user-persona-2 {
+  width: 37.0312%;
+  margin-top: calc(80.9253 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.goals-and-needs {
+  width: 25.3906%;
+  margin-top: calc(100.6128 * var(--u));
+  margin-right: calc(16.0925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.this-ball-is-the-most-2 {
+  width: 40.8594%;
+  margin-top: calc(199.3859 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.his-main-goal-is-to {
+  width: 25.3906%;
+  margin-top: calc(104.0735 * var(--u));
+  margin-right: calc(16.0925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.behavior-and-preferences-2 {
+  width: 25.3906%;
+  margin-top: calc(115.3784 * var(--u));
+  margin-right: calc(16.0925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.he-would-like-an-app-2 {
+  width: 25.3906%;
+  margin-top: calc(118.8391 * var(--u));
+  margin-right: calc(16.0925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.this-ball-is-the-first-2 {
+  width: 40.8594%;
+  margin-top: calc(199.3859 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.trends-matrix {
+  width: 37.0312%;
+  margin-top: calc(177.7223 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.i-created-a-trends-matrix {
+  width: 40.8594%;
+  margin-top: calc(231.9641 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-08-19-at {
+  width: 13.5608%;
+  margin-top: calc(227.9664 * var(--u));
+  margin-left: calc(25.6836 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+  display: none;
+}
+
+.trends-matrix-2 {
+  width: 37.0312%;
+  margin-top: calc(201.0034 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.concepts {
+  width: 37.0312%;
+  margin-top: calc(177.7223 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.i-created-a-trends-matrix-2 {
+  width: 51.4844%;
+  margin-top: calc(207.0423 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.tech {
+  width: 9.6875%;
+  margin-top: calc(220.4407 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.users {
+  width: 9.6875%;
+  margin-top: calc(230.0501 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.color {
+  width: 9.6875%;
+  margin-top: calc(238.3313 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.texture {
+  width: 9.6875%;
+  margin-top: calc(247.8626 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.weight {
+  width: 9.6875%;
+  margin-top: calc(257.3938 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.energy-source {
+  width: 9.6875%;
+  margin-top: calc(266.7688 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.bluetooth-sensors-that-tracked-speed {
+  width: 17.3181%;
+  margin-top: calc(219.2298 * var(--u));
+  margin-left: calc(38.1226 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.physical-object {
+  width: 25.3906%;
+  margin-top: calc(148.5816 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.early-adapters-techies-hobbyists-or {
+  width: 17.3181%;
+  margin-top: calc(228.8391 * var(--u));
+  margin-left: calc(38.1226 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.high-contrast-traditional-black-and {
+  width: 17.3181%;
+  margin-top: calc(237.1204 * var(--u));
+  margin-left: calc(38.1226 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.smooth-or-dimpled-basic-golf {
+  width: 17.3181%;
+  margin-top: calc(246.6516 * var(--u));
+  margin-left: calc(38.1226 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.standard-410g-450g-traditional-fifa {
+  width: 17.3181%;
+  margin-top: calc(256.1829 * var(--u));
+  margin-left: calc(38.1226 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.plugin-charging-balls-had-a {
+  width: 17.3181%;
+  margin-top: calc(265.5579 * var(--u));
+  margin-left: calc(38.1226 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.formerly {
+  width: 9.6875%;
+  margin-top: calc(213.8941 * var(--u));
+  margin-left: calc(41.9385 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.n500-hz-imu-and-uwb {
+  width: 17.3181%;
+  margin-top: calc(219.2298 * var(--u));
+  margin-right: calc(25.1831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.pro-academys-and-refs-also {
+  width: 17.3181%;
+  margin-top: calc(228.8391 * var(--u));
+  margin-right: calc(25.1831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.led-timer-display-voice-assistance {
+  width: 25.3906%;
+  margin-top: calc(166.808 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.national-cultural-branding-indescent-finishes {
+  width: 17.3181%;
+  margin-top: calc(237.1204 * var(--u));
+  margin-right: calc(25.1831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.engineered-skins-speed-shell-or {
+  width: 17.3181%;
+  margin-top: calc(246.6516 * var(--u));
+  margin-right: calc(25.1831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.balanced-zero-wing-sensors-so {
+  width: 17.3181%;
+  margin-top: calc(256.1829 * var(--u));
+  margin-right: calc(25.1831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.inductive-wireless-charging-balls-sit {
+  width: 17.3181%;
+  margin-top: calc(265.5579 * var(--u));
+  margin-right: calc(25.1831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.currently {
+  width: 9.6875%;
+  margin-top: calc(213.8941 * var(--u));
+  margin-right: calc(28.9978 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.ai-nanotech-balls-with-on {
+  width: 17.3181%;
+  margin-top: calc(219.2298 * var(--u));
+  margin-right: calc(5.5713 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.grassroots-diy-accessible-for-smart {
+  width: 17.3181%;
+  margin-top: calc(228.8391 * var(--u));
+  margin-right: calc(5.5701 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.adaptive-dynamic-possible-use-of {
+  width: 17.3181%;
+  margin-top: calc(237.1204 * var(--u));
+  margin-right: calc(5.5701 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.individual-player-analysis-recruitment-help {
+  width: 25.3906%;
+  margin-top: calc(166.808 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.haptic-self-healing-biometric-surfaces {
+  width: 17.3181%;
+  margin-top: calc(246.6516 * var(--u));
+  margin-right: calc(5.5688 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.variable-density-materials-that-maintain {
+  width: 17.3181%;
+  margin-top: calc(256.1829 * var(--u));
+  margin-right: calc(5.5688 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.kinetic-energy-harvesting-sensors-powered {
+  width: 17.3181%;
+  margin-top: calc(265.5579 * var(--u));
+  margin-right: calc(5.5688 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.emerging {
+  width: 9.6875%;
+  margin-top: calc(213.8941 * var(--u));
+  margin-right: calc(9.3872 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.concepts-for-physical-object {
+  width: 37.0312%;
+  margin-top: calc(281.8616 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.led-timer-display-voice-assistance-2 {
+  width: 51.4844%;
+  margin-top: calc(285.3235 * var(--u));
+  margin-right: calc(21.4831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.concepts-for-interface {
+  width: 37.0312%;
+  margin-top: calc(296.2366 * var(--u));
+  margin-left: calc(27.0288 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.individual-player-analysis-recruitment-help-2 {
+  width: 51.4844%;
+  margin-top: calc(299.6985 * var(--u));
+  margin-right: calc(21.4831 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.concepts-for-interface-2 {
+  width: 25.3906%;
+  margin-top: calc(148.5816 * var(--u));
+  margin-right: calc(16.0948 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.super-iball-3 {
+  width: 11.9421%;
+  margin-top: calc(162.8785 * var(--u));
+  margin-left: calc(26.4941 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+  display: none;
+}
+
+.i-created-a-trends-matrix-3 {
+  width: 51.4844%;
+  margin-top: calc(135.7923 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.section-3 .stage {
+  min-height: calc(473.5156 * var(--u));
+}
+
+.initial-wireframes-1 {
+  width: 69.1168%;
+  margin-top: calc(201.8628 * var(--u));
+  margin-right: calc(8.8574 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.538;
+}
+
+.microfiber-tpu-thermal-bonding-on {
+  width: 51.4844%;
+  margin-top: calc(185.4798 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.final-direction {
+  width: 37.0312%;
+  margin-top: calc(8.1909 * var(--u));
+  margin-left: calc(26.8702 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.after-my-extensive-research-i {
+  width: 51.4844%;
+  margin-top: calc(14.2298 * var(--u));
+  margin-right: calc(21.6443 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.stat-categories {
+  width: 37.0312%;
+  margin-top: calc(23.1909 * var(--u));
+  margin-left: calc(26.8702 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.the-app-tracks-6-different {
+  width: 51.4844%;
+  margin-top: calc(29.4641 * var(--u));
+  margin-right: calc(21.6443 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.precision {
+  width: 37.0312%;
+  margin-top: calc(38.7354 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.passing-accuracy-and-sweet-spot {
+  width: 51.4844%;
+  margin-top: calc(42.1985 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.power {
+  width: 37.0312%;
+  margin-top: calc(45.1416 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.peak-shot-velocity-and-long {
+  width: 51.4844%;
+  margin-top: calc(48.6048 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.technique {
+  width: 37.0312%;
+  margin-top: calc(51.5479 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.technique-2 {
+  width: 37.0312%;
+  margin-top: calc(51.5479 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.spin-rate-rpm-on-crosses {
+  width: 51.4844%;
+  margin-top: calc(55.011 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.spin-rate-rpm-on-crosses-2 {
+  width: 51.4844%;
+  margin-top: calc(55.011 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.quickness {
+  width: 37.0312%;
+  margin-top: calc(58.1885 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.release-time-how-long-the {
+  width: 51.4844%;
+  margin-top: calc(61.6516 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.volume {
+  width: 37.0312%;
+  margin-top: calc(64.8291 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.total-touches-or-time-on {
+  width: 51.4844%;
+  margin-top: calc(68.2923 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.control {
+  width: 37.0312%;
+  margin-top: calc(71.2354 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.quality-of-the-first-touch {
+  width: 51.4844%;
+  margin-top: calc(74.6985 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.kinetic-energy-harvesting {
+  width: 42.8125%;
+  margin-top: calc(80.8472 * var(--u));
+  margin-left: calc(26.8702 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.the-use-of-kinetic-energy {
+  width: 51.4844%;
+  margin-top: calc(87.1204 * var(--u));
+  margin-right: calc(21.6443 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.keh-drawing {
+  width: 57.3754%;
+  margin-top: calc(93.9709 * var(--u));
+  margin-right: calc(15.5994 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.5459;
+}
+
+.weight-distribution {
+  width: 37.0312%;
+  margin-top: calc(128.8135 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.having-electronics-inside-the-bladder {
+  width: 51.4844%;
+  margin-top: calc(132.2766 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.micro-copper-coil-neodymium-magnet {
+  width: 42.3438%;
+  margin-top: calc(138.5791 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.converts-kinetic-energy-from-ball {
+  width: 51.4844%;
+  margin-top: calc(142.0423 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.solid-state-lithium-polymer-battery {
+  width: 42.3438%;
+  margin-top: calc(145.0635 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.compact-ultra-lightweight-rechargeable-cell {
+  width: 51.4844%;
+  margin-top: calc(148.5266 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.imu-bluetooth-low-energy-ble {
+  width: 42.3438%;
+  margin-top: calc(151.626 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.n6-axis-accelerometer-gyroscope-chip {
+  width: 51.4844%;
+  margin-top: calc(155.0891 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.shock-absorbing-housing-6-8 {
+  width: 42.3438%;
+  margin-top: calc(158.3448 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.lightweight-polycarbonate-silicone-enclosure {
+  width: 51.4844%;
+  margin-top: calc(161.8079 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.suspension-tether-harness-3-5 {
+  width: 42.3438%;
+  margin-top: calc(165.1416 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.high-tensile-elastomer-strands-securing {
+  width: 51.4844%;
+  margin-top: calc(168.6048 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.total-electronics-weight-36-48 {
+  width: 42.3438%;
+  margin-top: calc(171.5479 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.i-also-researched-how-to {
+  width: 51.4844%;
+  margin-top: calc(175.011 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.options-for-lighter-materials {
+  width: 42.3438%;
+  margin-top: calc(182.0166 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.lo-fi-wireframes {
+  width: 42.8125%;
+  margin-top: calc(197.6441 * var(--u));
+  margin-left: calc(26.8702 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.i-created-initial-wireframes-as {
+  width: 51.4844%;
+  margin-top: calc(203.9173 * var(--u));
+  margin-right: calc(21.6443 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.user-testing {
+  width: 42.8125%;
+  margin-top: calc(236.5503 * var(--u));
+  margin-left: calc(26.8702 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.doing-a-simple-a-b {
+  width: 51.4844%;
+  margin-top: calc(247.6673 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.a-b-testing {
+  width: 42.3438%;
+  margin-top: calc(244.2041 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.i-did-usability-testing-for {
+  width: 51.4844%;
+  margin-top: calc(261.0266 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.usability-testing {
+  width: 42.3438%;
+  margin-top: calc(257.5635 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.final-design {
+  width: 42.8125%;
+  margin-top: calc(270.4566 * var(--u));
+  margin-left: calc(26.8702 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.the-onboarding-for-this-app {
+  width: 51.4844%;
+  margin-top: calc(279.9329 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.onboarding {
+  width: 42.3438%;
+  margin-top: calc(276.4698 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.onboarding-screens {
+  width: 69.1162%;
+  margin-top: calc(286.3928 * var(--u));
+  margin-right: calc(8.8574 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.538;
+}
+
+.player-ranking-screens {
+  width: 42.3438%;
+  margin-top: calc(325.0635 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.the-home-page-has-a {
+  width: 51.4844%;
+  margin-top: calc(328.5266 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.player-ranking-screens-2 {
+  width: 69.1162%;
+  margin-top: calc(334.9866 * var(--u));
+  margin-right: calc(8.855 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.538;
+  object-position: 50% 28.4%;
+}
+
+.ai-assistant-screens {
+  width: 69.1162%;
+  margin-top: calc(383.5022 * var(--u));
+  margin-right: calc(8.8537 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.538;
+}
+
+.the-volt-ai-assistant-is {
+  width: 51.4844%;
+  margin-top: calc(377.0423 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.ai-assistant {
+  width: 42.3438%;
+  margin-top: calc(373.5791 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.connectivity-screens {
+  width: 69.1162%;
+  margin-top: calc(431.6272 * var(--u));
+  margin-right: calc(8.8526 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.538;
+}
+
+.the-ball-vital-screen-shows {
+  width: 51.4844%;
+  margin-top: calc(425.1673 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.ball-vital-screen {
+  width: 42.3438%;
+  margin-top: calc(421.7041 * var(--u));
+  margin-left: calc(27.0264 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.quality-of-the-first-touch-2 {
+  width: 51.4844%;
+  margin-top: calc(68.2923 * var(--u));
+  margin-right: calc(21.4856 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.having-electronics-inside-the-bladder-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.converts-kinetic-energy-from-ball-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.compact-ultra-lightweight-rechargeable-cell-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.n6-axis-accelerometer-gyroscope-chip-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.lightweight-polycarbonate-silicone-enclosure-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.high-tensile-elastomer-strands-securing-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.i-also-researched-how-to-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.microfiber-tpu-thermal-bonding-on-2 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.doing-a-simple-a-b-2 {
+  width: 51.4844%;
+  margin-top: calc(203.9172 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.i-did-usability-testing-for-2 {
+  width: 51.4844%;
+  margin-top: calc(203.9172 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.the-onboarding-for-this-app-2 {
+  width: 51.4844%;
+  margin-top: calc(203.9172 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.the-home-page-has-a-2 {
+  width: 51.4844%;
+  margin-top: calc(203.9172 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.the-volt-ai-assistant-is-2 {
+  width: 51.4844%;
+  margin-top: calc(203.9172 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.the-volt-ai-assistant-is-3 {
+  width: 51.4844%;
+  margin-top: calc(203.9172 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.converts-kinetic-energy-from-ball-3 {
+  width: 51.4844%;
+  margin-top: calc(87.1205 * var(--u));
+  margin-right: calc(21.6444 * var(--u));
+  align-self: start;
+  justify-self: end;
+  display: none;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.page-nav {
+  margin-top: calc(17.4048 * var(--u));
+  margin-left: calc(5.0244 * var(--u));
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(347.6362 * var(--u));
+  }
+
+  .volt-smart-soccer-ball {
+    width: 80.9018%;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .volt-is-a-smart-soccer {
+    width: 65.2123%;
+    margin-top: calc(20.2364 * var(--u));
+    margin-right: calc(7.1795 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-08-04-at {
+    width: 15.2978%;
+    margin-top: calc(73.778 * var(--u));
+    margin-left: calc(30.2277 * var(--u));
+  }
+
+  .screenshot-2026-08-04-at-2 {
+    width: 29.413%;
+    margin-top: calc(79.262 * var(--u));
+    margin-right: calc(9.1336 * var(--u));
+    aspect-ratio: 1 / 0.7691;
+  }
+
+  .prototype {
+    width: 37.0103%;
+    margin-top: calc(115.7854 * var(--u));
+    margin-left: calc(19.369 * var(--u));
+    font-size: calc(3.037 * var(--u));
+  }
+
+  .commercial {
+    width: 37.0103%;
+    margin-top: calc(115.7854 * var(--u));
+    margin-right: calc(5.3326 * var(--u));
+    font-size: calc(3.037 * var(--u));
+  }
+
+  .problem {
+    width: 80.9018%;
+    margin-top: calc(133.029 * var(--u));
+    margin-right: calc(-8.5097 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .it-is-difficult-for-high {
+    width: 65.7252%;
+    margin-top: calc(143.9061 * var(--u));
+    margin-right: calc(6.6667 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .solution {
+    width: 80.9018%;
+    margin-top: calc(195.701 * var(--u));
+    margin-right: calc(-8.5097 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .create-a-smart-soccer-ball {
+    width: 65.7252%;
+    margin-top: calc(205.8613 * var(--u));
+    margin-right: calc(6.6667 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .immediate-feedback-and-stats-individual {
+    width: 65.7252%;
+    margin-top: calc(225.0921 * var(--u));
+    margin-right: calc(6.6667 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .video-volt {
+    width: 68.2802%;
+    margin-top: calc(286.2779 * var(--u));
+    margin-right: calc(4.1146 * var(--u));
+  }
+
+  .section-2 .stage {
+    min-height: calc(910.5889 * var(--u));
+  }
+
+  .field-research {
+    width: 80.9018%;
+    margin-top: calc(10.8695 * var(--u));
+    margin-right: calc(-7.9487 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .i-was-able-to-work {
+    width: 65.7252%;
+    margin-top: calc(22.6644 * var(--u));
+    margin-right: calc(7.2236 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .img-0144 {
+    margin-top: calc(54.0505 * var(--u));
+    margin-left: calc(31.5746 * var(--u));
+  }
+
+  .practice-findings {
+    width: 80.9018%;
+    margin-top: calc(75.8054 * var(--u));
+    margin-right: calc(-7.9487 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .lots-of-quickness-drills-about {
+    width: 65.7252%;
+    margin-top: calc(202.9646 * var(--u));
+    margin-right: calc(7.3277 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .interview-findings {
+    width: 80.9018%;
+    margin-top: calc(129.1508 * var(--u));
+    margin-right: calc(-7.9487 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .i-interviewed-with-jordan-sophomore {
+    width: 65.7252%;
+    margin-top: calc(139.0305 * var(--u));
+    margin-right: calc(7.3277 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .drill-findings {
+    width: 80.9018%;
+    margin-top: calc(193.3895 * var(--u));
+    margin-right: calc(-7.8367 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .the-ball-was-heavier-than {
+    width: 65.7252%;
+    margin-top: calc(85.7492 * var(--u));
+    margin-right: calc(7.3356 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .vector-356 {
+    margin-top: calc(242.48 * var(--u));
+    margin-right: calc(9.6113 * var(--u));
+  }
+
+  .tony-58-years-old-soccer {
+    width: 51.1098%;
+    margin-top: calc(252.4518 * var(--u));
+    margin-right: calc(22.0233 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .background-and-context {
+    width: 80.9018%;
+    margin-top: calc(347.6723 * var(--u));
+    margin-right: calc(-7.9408 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .he-is-not-very-good {
+    width: 65.7252%;
+    margin-top: calc(277.4159 * var(--u));
+    margin-right: calc(7.3356 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .pain-points-and-frustration {
+    width: 80.9018%;
+    margin-top: calc(312.452 * var(--u));
+    margin-right: calc(-7.9408 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .he-doesn-t-have-a {
+    width: 65.7252%;
+    margin-top: calc(320.2685 * var(--u));
+    margin-right: calc(7.4038 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .comparison {
+    width: 80.9018%;
+    margin-top: calc(450.6572 * var(--u));
+    margin-right: calc(-7.9408 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .i-researched-three-different-smart {
+    width: 65.7252%;
+    margin-top: calc(461.7428 * var(--u));
+    margin-right: calc(7.3356 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .soccer-ball-1 {
+    width: 19.6314%;
+    margin-top: calc(507.4479 * var(--u));
+    margin-left: calc(27.0353 * var(--u));
+  }
+
+  .dribble-up {
+    width: 17.3197%;
+    margin-top: calc(561.851 * var(--u));
+    margin-left: calc(27.0354 * var(--u));
+  }
+
+  .super-iball {
+    width: 17.4079%;
+    margin-top: calc(774.2046 * var(--u));
+    margin-left: calc(27.0392 * var(--u));
+  }
+
+  .adidas-trionda {
+    width: 80.9018%;
+    margin-top: 0px;
+    margin-right: calc(-11.3382 * var(--u));
+    margin-bottom: calc(-30.1923 * var(--u));
+    align-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .this-ball-is-the-official {
+    width: 44.9559%;
+    margin-top: calc(650.1603 * var(--u));
+    margin-right: calc(7.3356 * var(--u));
+    display: none;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .adidas-trionda-2 {
+    width: 80.9018%;
+    margin-top: calc(501.5505 * var(--u));
+    margin-right: calc(-7.8367 * var(--u));
+    align-self: start;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .user-persona {
+    width: 80.9014%;
+    margin-top: calc(242.8687 * var(--u));
+    margin-right: calc(-7.9487 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: block;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .he-would-like-an-app {
+    width: 65.7252%;
+    margin-top: calc(355.8774 * var(--u));
+    margin-right: calc(7.2356 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .behavior-and-preferences {
+    width: 80.9014%;
+    margin-top: calc(414.8518 * var(--u));
+    margin-right: calc(-7.9408 * var(--u));
+    display: block;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .real-time-data-and-it {
+    width: 65.7171%;
+    margin-top: calc(527.2877 * var(--u));
+    margin-right: calc(7.3277 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .dribbleup {
+    width: 80.9014%;
+    margin-top: calc(552.5803 * var(--u));
+    margin-right: calc(-7.8367 * var(--u));
+    display: block;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .technology-with-a-mobile-app {
+    width: 65.7252%;
+    margin-top: calc(580.0562 * var(--u));
+    margin-right: calc(7.3277 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .super-iball-2 {
+    width: 80.9014%;
+    margin-top: calc(621.5546 * var(--u));
+    margin-right: calc(-7.8367 * var(--u));
+    display: block;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .small-tracking-sensor-suspended-in {
+    width: 65.7252%;
+    margin-top: calc(651.6067 * var(--u));
+    margin-right: calc(7.3239 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .dribbleup-2 {
+    width: 80.9018%;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: calc(-17.6562 * var(--u));
+    margin-left: calc(1.2379 * var(--u));
+    align-self: end;
+    justify-self: start;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .this-ball-is-the-most {
+    width: 44.9559%;
+    margin-top: calc(702.8767 * var(--u));
+    margin-right: calc(7.3356 * var(--u));
+    display: none;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .this-ball-is-the-official-2 {
+    width: 44.9399%;
+    margin-top: calc(508.8782 * var(--u));
+    margin-right: calc(8.3934 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .this-ball-is-the-first {
+    width: 44.9559%;
+    margin-top: calc(774.6874 * var(--u));
+    margin-right: calc(7.3356 * var(--u));
+    display: none;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .img-0138 {
+    margin-top: calc(54.0505 * var(--u));
+    margin-right: calc(14.5354 * var(--u));
+  }
+
+  .user-persona-2 {
+    width: 80.9018%;
+    margin-top: 0px;
+    margin-right: calc(7.6764 * var(--u));
+    margin-bottom: calc(-25.7651 * var(--u));
+    margin-left: 0px;
+    align-self: end;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .goals-and-needs {
+    width: 80.9018%;
+    margin-top: calc(379.2108 * var(--u));
+    margin-right: calc(-7.9408 * var(--u));
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .this-ball-is-the-most-2 {
+    width: 44.9399%;
+    margin-top: calc(561.3382 * var(--u));
+    margin-right: calc(6.8669 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .his-main-goal-is-to {
+    width: 65.7252%;
+    margin-top: calc(387.5441 * var(--u));
+    margin-right: calc(7.3356 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .behavior-and-preferences-2 {
+    width: 80.9018%;
+    margin-top: 0px;
+    margin-right: calc(-0.8733 * var(--u));
+    margin-bottom: calc(-18.9382 * var(--u));
+    align-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .he-would-like-an-app-2 {
+    width: 65.7252%;
+    margin-top: calc(423.8261 * var(--u));
+    margin-right: calc(7.2356 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .this-ball-is-the-first-2 {
+    width: 44.9399%;
+    margin-top: calc(632.6644 * var(--u));
+    margin-right: calc(6.859 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .trends-matrix {
+    width: 80.9014%;
+    margin-top: calc(702.1433 * var(--u));
+    margin-right: calc(-7.9367 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: block;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .i-created-a-trends-matrix {
+    width: 65.7252%;
+    margin-top: calc(740.581 * var(--u));
+    margin-right: calc(7.2395 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-08-19-at {
+    width: 65.4863%;
+    margin-top: calc(738.3054 * var(--u));
+    margin-right: calc(7.492 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.8488;
+    display: block;
+  }
+
+  .trends-matrix-2 {
+    width: 80.9018%;
+    margin-top: calc(1009.992 * var(--u));
+    margin-right: calc(-8.8303 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .concepts {
+    width: 80.9014%;
+    margin-top: calc(805.0161 * var(--u));
+    margin-right: calc(-7.9287 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: block;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .i-created-a-trends-matrix-2 {
+    width: 43.4175%;
+    margin-top: calc(970.0882 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(17.7805 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .tech {
+    width: 80.9018%;
+    margin-top: calc(978.8382 * var(--u));
+    margin-right: calc(-18.3374 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .users {
+    width: 80.9018%;
+    margin-top: calc(991.5305 * var(--u));
+    margin-left: calc(-9.7997 * var(--u));
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .color {
+    width: 80.9018%;
+    margin-top: calc(971.1139 * var(--u));
+    margin-right: calc(7.0874 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .texture {
+    width: 80.9018%;
+    margin-top: calc(969.6074 * var(--u));
+    margin-left: calc(-9.7036 * var(--u));
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .weight {
+    width: 80.9018%;
+    margin-top: 0px;
+    margin-right: calc(-11.7749 * var(--u));
+    margin-bottom: calc(-16.3903 * var(--u));
+    margin-left: 0px;
+    align-self: end;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .energy-source {
+    width: 80.9018%;
+    margin-top: 0px;
+    margin-right: calc(-11.7708 * var(--u));
+    margin-bottom: calc(-25.7651 * var(--u));
+    margin-left: 0px;
+    align-self: end;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .bluetooth-sensors-that-tracked-speed {
+    width: 43.4175%;
+    margin-top: calc(963.081 * var(--u));
+    margin-right: calc(-7.8046 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .physical-object {
+    width: 80.9014%;
+    margin-top: calc(819.2108 * var(--u));
+    margin-right: calc(-7.9408 * var(--u));
+    display: block;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .early-adapters-techies-hobbyists-or {
+    width: 43.4175%;
+    margin-top: calc(962.6523 * var(--u));
+    margin-left: calc(9.0305 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .high-contrast-traditional-black-and {
+    width: 43.4175%;
+    margin-top: calc(990.1403 * var(--u));
+    margin-left: calc(14.7036 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .smooth-or-dimpled-basic-golf {
+    width: 43.4175%;
+    margin-top: calc(981.3703 * var(--u));
+    margin-left: calc(5.1923 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .standard-410g-450g-traditional-fifa {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(14.6154 * var(--u));
+    margin-bottom: calc(-14.4069 * var(--u));
+    margin-left: 0px;
+    align-self: end;
+    justify-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .plugin-charging-balls-had-a {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(14.6195 * var(--u));
+    margin-bottom: calc(-23.782 * var(--u));
+    margin-left: 0px;
+    align-self: end;
+    justify-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .formerly {
+    width: 80.9018%;
+    margin-top: calc(991.5305 * var(--u));
+    margin-right: calc(-6.21 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .n500-hz-imu-and-uwb {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(-3.8462 * var(--u));
+    margin-bottom: calc(-36.3703 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .pro-academys-and-refs-also {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: calc(-29.1908 * var(--u));
+    margin-left: calc(23.069 * var(--u));
+    align-self: end;
+    justify-self: start;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .led-timer-display-voice-assistance {
+    width: 65.7252%;
+    margin-top: calc(828.1851 * var(--u));
+    margin-right: calc(7.2356 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .national-cultural-branding-indescent-finishes {
+    width: 43.4175%;
+    margin-top: calc(1023.3454 * var(--u));
+    margin-right: calc(23.8782 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .engineered-skins-speed-shell-or {
+    width: 43.4175%;
+    margin-top: calc(930.529 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(12.2277 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .balanced-zero-wing-sensors-so {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(21.3382 * var(--u));
+    margin-bottom: calc(-17.2277 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .inductive-wireless-charging-balls-sit {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(21.3382 * var(--u));
+    margin-bottom: calc(-23.782 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .currently {
+    width: 80.9018%;
+    margin-top: calc(975.1403 * var(--u));
+    margin-right: calc(3.8944 * var(--u));
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .ai-nanotech-balls-with-on {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(-5.6451 * var(--u));
+    margin-bottom: calc(-46.3703 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .grassroots-diy-accessible-for-smart {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(10.8013 * var(--u));
+    margin-bottom: calc(-14.391 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .adaptive-dynamic-possible-use-of {
+    width: 43.4175%;
+    margin-top: calc(927.8364 * var(--u));
+    margin-right: calc(-3.049 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .individual-player-analysis-recruitment-help {
+    width: 65.7252%;
+    margin-top: calc(867.4159 * var(--u));
+    margin-right: calc(7.2356 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .haptic-self-healing-biometric-surfaces {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(23.5177 * var(--u));
+    margin-bottom: calc(-27.2715 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .variable-density-materials-that-maintain {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(1.7228 * var(--u));
+    margin-bottom: calc(-17.2277 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .kinetic-energy-harvesting-sensors-powered {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(1.7228 * var(--u));
+    margin-bottom: calc(-26.6026 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .emerging {
+    width: 80.9018%;
+    margin-top: calc(980.3446 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(2.2677 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .concepts-for-physical-object {
+    width: 80.9018%;
+    margin-top: 0px;
+    margin-right: calc(-11.7708 * var(--u));
+    margin-bottom: calc(-50.0882 * var(--u));
+    margin-left: 0px;
+    align-self: end;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .led-timer-display-voice-assistance-2 {
+    width: 43.4175%;
+    margin-top: 0px;
+    margin-right: calc(17.6362 * var(--u));
+    margin-bottom: calc(-52.0113 * var(--u));
+    align-self: end;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .concepts-for-interface {
+    width: 80.9018%;
+    margin-top: calc(1000.7613 * var(--u));
+    margin-right: calc(7.0874 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    display: none;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .individual-player-analysis-recruitment-help-2 {
+    width: 43.4175%;
+    margin-top: calc(938.9905 * var(--u));
+    margin-right: calc(26.851 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .concepts-for-interface-2 {
+    width: 80.9014%;
+    margin-top: calc(858.4415 * var(--u));
+    margin-right: calc(-7.9408 * var(--u));
+    display: block;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .super-iball-3 {
+    width: 17.3197%;
+    margin-top: calc(633.1331 * var(--u));
+    margin-left: calc(27.0354 * var(--u));
+    display: block;
+  }
+
+  .i-created-a-trends-matrix-3 {
+    width: 65.7252%;
+    margin-top: calc(712.7685 * var(--u));
+    margin-right: calc(7.2356 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .section-3 .stage {
+    min-height: calc(1249.6554 * var(--u));
+  }
+
+  .initial-wireframes-1 {
+    width: 74.8796%;
+    margin-top: calc(715.9615 * var(--u));
+    margin-right: calc(3.3254 * var(--u));
+    aspect-ratio: 1 / 0.5379;
+  }
+
+  .microfiber-tpu-thermal-bonding-on {
+    width: 43.4175%;
+    margin-top: calc(708.0369 * var(--u));
+    margin-right: calc(21.4785 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .final-direction {
+    width: 80.9018%;
+    margin-top: calc(7.2997 * var(--u));
+    margin-right: calc(-7.7685 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .after-my-extensive-research-i {
+    width: 64.4431%;
+    margin-top: calc(19.8597 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .stat-categories {
+    width: 80.9018%;
+    margin-top: calc(67.0354 * var(--u));
+    margin-right: calc(-7.7685 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .the-app-tracks-6-different {
+    width: 64.4431%;
+    margin-top: calc(78.6938 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .precision {
+    width: 80.9018%;
+    margin-top: calc(142.8367 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .passing-accuracy-and-sweet-spot {
+    width: 64.4431%;
+    margin-top: calc(151.17 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(27.0233 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .power {
+    width: 80.9018%;
+    margin-top: calc(164.1146 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .peak-shot-velocity-and-long {
+    width: 64.4431%;
+    margin-top: calc(172.1915 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(27.0233 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .technique {
+    width: 80.9018%;
+    margin-top: calc(185.3926 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .technique-2 {
+    width: 80.9018%;
+    margin-top: calc(226.779 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .spin-rate-rpm-on-crosses {
+    width: 64.4431%;
+    margin-top: calc(214.4951 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .spin-rate-rpm-on-crosses-2 {
+    width: 64.4431%;
+    margin-top: calc(193.4695 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .quickness {
+    width: 80.9018%;
+    margin-top: calc(206.6467 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .release-time-how-long-the {
+    width: 64.4431%;
+    margin-top: calc(234.3149 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .volume {
+    width: 80.9018%;
+    margin-top: calc(246.2341 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .total-touches-or-time-on {
+    width: 64.4431%;
+    margin-top: calc(253.9303 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(27.0233 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .control {
+    width: 80.9018%;
+    margin-top: calc(265.8495 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .quality-of-the-first-touch {
+    width: 64.4431%;
+    margin-top: calc(273.4136 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .kinetic-energy-harvesting {
+    width: 80.9018%;
+    margin-top: calc(289.8197 * var(--u));
+    margin-right: calc(-7.9246 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .the-use-of-kinetic-energy {
+    width: 64.4431%;
+    margin-top: calc(311.222 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .keh-drawing {
+    width: 75.1097%;
+    margin-top: calc(353.3895 * var(--u));
+    margin-right: calc(4.409 * var(--u));
+    aspect-ratio: 1 / 0.5458;
+  }
+
+  .weight-distribution {
+    width: 80.9018%;
+    margin-top: calc(397.9808 * var(--u));
+    margin-right: calc(-7.9167 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .having-electronics-inside-the-bladder {
+    width: 64.4431%;
+    margin-top: calc(405.6131 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(27.0192 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.307 * var(--u));
+  }
+
+  .micro-copper-coil-neodymium-magnet {
+    width: 64.4431%;
+    margin-top: calc(437.8526 * var(--u));
+    margin-right: calc(8.6939 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .converts-kinetic-energy-from-ball {
+    width: 64.4431%;
+    margin-top: calc(483.061 * var(--u));
+    margin-right: calc(8.5377 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .solid-state-lithium-polymer-battery {
+    width: 64.4431%;
+    margin-top: calc(476.5946 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .compact-ultra-lightweight-rechargeable-cell {
+    width: 64.4431%;
+    margin-top: calc(490.0641 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8631 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .imu-bluetooth-low-energy-ble {
+    width: 64.4431%;
+    margin-top: calc(502.3879 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .n6-axis-accelerometer-gyroscope-chip {
+    width: 43.4175%;
+    margin-top: calc(584.8318 * var(--u));
+    margin-right: calc(21.4785 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .shock-absorbing-housing-6-8 {
+    width: 64.4431%;
+    margin-top: calc(528.5938 * var(--u));
+    margin-right: calc(8.5377 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .lightweight-polycarbonate-silicone-enclosure {
+    width: 43.4175%;
+    margin-top: calc(591.5505 * var(--u));
+    margin-right: calc(21.4785 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .suspension-tether-harness-3-5 {
+    width: 64.4431%;
+    margin-top: calc(554.6274 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .high-tensile-elastomer-strands-securing {
+    width: 64.4431%;
+    margin-top: calc(568.3454 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .total-electronics-weight-36-48 {
+    width: 64.4431%;
+    margin-top: calc(581.799 * var(--u));
+    margin-right: calc(8.698 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .i-also-researched-how-to {
+    width: 43.4175%;
+    margin-top: calc(622.44 * var(--u));
+    margin-right: calc(21.4785 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .options-for-lighter-materials {
+    width: 64.4431%;
+    margin-top: calc(627.6523 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .lo-fi-wireframes {
+    width: 80.9018%;
+    margin-top: calc(690.7172 * var(--u));
+    margin-right: calc(-7.9167 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .i-created-initial-wireframes-as {
+    width: 64.4431%;
+    margin-top: calc(703.2372 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(27.0113 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .user-testing {
+    width: 80.9018%;
+    margin-top: calc(753.9785 * var(--u));
+    margin-right: calc(-7.9167 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .doing-a-simple-a-b {
+    width: 64.4431%;
+    margin-top: calc(773.8182 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(26.8669 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .a-b-testing {
+    width: 80.9018%;
+    margin-top: calc(766.4423 * var(--u));
+    margin-right: calc(-7.9167 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .i-did-usability-testing-for {
+    width: 43.4175%;
+    margin-top: calc(868.4615 * var(--u));
+    margin-right: calc(21.4785 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .usability-testing {
+    width: 80.9018%;
+    margin-top: calc(823.71 * var(--u));
+    margin-right: calc(-7.9167 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .final-design {
+    width: 80.9018%;
+    margin-top: calc(868.1451 * var(--u));
+    margin-right: calc(-7.9167 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .the-onboarding-for-this-app {
+    width: 43.4175%;
+    margin-top: calc(1023.5177 * var(--u));
+    margin-right: calc(21.4785 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .onboarding {
+    width: 80.9018%;
+    margin-top: calc(881.3141 * var(--u));
+    margin-right: calc(-7.9167 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .onboarding-screens {
+    width: 77.8481%;
+    margin-top: calc(932.4679 * var(--u));
+    margin-right: calc(0.9195 * var(--u));
+    aspect-ratio: 1 / 0.5379;
+  }
+
+  .player-ranking-screens {
+    width: 66.2861%;
+    margin-top: calc(978.3895 * var(--u));
+    margin-right: calc(6.6987 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .the-home-page-has-a {
+    width: 43.4175%;
+    margin-top: calc(1038.7821 * var(--u));
+    margin-right: calc(24.5554 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .player-ranking-screens-2 {
+    width: 77.8481%;
+    margin-top: calc(1024.4392 * var(--u));
+    margin-right: calc(0.9174 * var(--u));
+    aspect-ratio: 1 / 0.5379;
+  }
+
+  .ai-assistant-screens {
+    width: 77.8481%;
+    margin-top: calc(1115.2926 * var(--u));
+    margin-right: calc(0.9174 * var(--u));
+    aspect-ratio: 1 / 0.5379;
+  }
+
+  .the-volt-ai-assistant-is {
+    width: 43.4175%;
+    margin-top: calc(1138.8341 * var(--u));
+    margin-right: calc(21.4785 * var(--u));
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .ai-assistant {
+    width: 69.1066%;
+    margin-top: calc(1069.2187 * var(--u));
+    margin-right: calc(3.8823 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .connectivity-screens {
+    width: 77.8481%;
+    margin-top: calc(1203.0649 * var(--u));
+    margin-right: calc(0.9136 * var(--u));
+    aspect-ratio: 1 / 0.5379;
+  }
+
+  .the-ball-vital-screen-shows {
+    width: 43.4175%;
+    margin-top: calc(1166.9592 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(27.0192 * var(--u));
+    justify-self: start;
+    display: none;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .ball-vital-screen {
+    width: 71.1579%;
+    margin-top: calc(1157.1674 * var(--u));
+    margin-right: calc(1.8228 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .quality-of-the-first-touch-2 {
+    width: 64.4431%;
+    margin-top: calc(273.9303 * var(--u));
+    margin-right: calc(8.5336 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .having-electronics-inside-the-bladder-2 {
+    width: 64.4431%;
+    margin-top: calc(405.8374 * var(--u));
+    margin-right: calc(8.6938 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .converts-kinetic-energy-from-ball-2 {
+    width: 64.4431%;
+    margin-top: 0px;
+    margin-right: calc(8.6938 * var(--u));
+    margin-bottom: calc(11.0777 * var(--u));
+    align-self: center;
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .compact-ultra-lightweight-rechargeable-cell-2 {
+    width: 64.4431%;
+    margin-top: calc(489.9359 * var(--u));
+    margin-right: calc(8.6938 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .n6-axis-accelerometer-gyroscope-chip-2 {
+    width: 64.4431%;
+    margin-top: calc(516.0897 * var(--u));
+    margin-right: calc(8.6938 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .lightweight-polycarbonate-silicone-enclosure-2 {
+    width: 64.4431%;
+    margin-top: calc(542.2436 * var(--u));
+    margin-right: calc(8.6938 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .high-tensile-elastomer-strands-securing-2 {
+    width: 64.4431%;
+    margin-top: calc(568.6539 * var(--u));
+    margin-right: calc(8.6938 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .i-also-researched-how-to-2 {
+    width: 64.4431%;
+    margin-top: calc(595.5769 * var(--u));
+    margin-right: calc(8.6938 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .microfiber-tpu-thermal-bonding-on-2 {
+    width: 64.4431%;
+    margin-top: calc(635.3205 * var(--u));
+    margin-right: calc(8.69 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .doing-a-simple-a-b-2 {
+    width: 64.4431%;
+    margin-top: calc(774.0064 * var(--u));
+    margin-right: calc(8.5456 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .i-did-usability-testing-for-2 {
+    width: 64.4431%;
+    margin-top: calc(831.1859 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .the-onboarding-for-this-app-2 {
+    width: 64.4431%;
+    margin-top: calc(888.8782 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .the-home-page-has-a-2 {
+    width: 64.4431%;
+    margin-top: calc(986.3141 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .the-volt-ai-assistant-is-2 {
+    width: 64.4431%;
+    margin-top: calc(1077.3397 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .the-volt-ai-assistant-is-3 {
+    width: 64.4431%;
+    margin-top: calc(1164.7756 * var(--u));
+    margin-right: calc(8.5418 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .converts-kinetic-energy-from-ball-3 {
+    width: 64.4431%;
+    margin-top: calc(457.1154 * var(--u));
+    margin-right: calc(8.5377 * var(--u));
+    display: block;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .page-nav {
+    margin-top: calc(33.6258 * var(--u));
+    margin-left: calc(3.2652 * var(--u));
+  }
+}

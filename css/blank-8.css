@@ -1,0 +1,208 @@
+/* About page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(66.4819 * var(--u));
+}
+
+.screenshot-2026-10-09-at {
+  width: 27.4431%;
+  margin-top: calc(7.1588 * var(--u));
+  margin-left: calc(15.0989 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.1324;
+}
+
+.about-me {
+  width: 37.655%;
+  margin-top: calc(7.1588 * var(--u));
+  margin-right: calc(15.0989 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.516 * var(--u));
+}
+
+.my-name-is-alex-kramer {
+  width: 30.9351%;
+  margin-top: calc(13.1256 * var(--u));
+  margin-right: calc(21.8188 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.563 * var(--u));
+}
+
+.alexkramer2-ku-edu {
+  width: 30.9351%;
+  margin-top: calc(33.2404 * var(--u));
+  margin-right: calc(21.8176 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+}
+
+.programs {
+  width: 10.6238%;
+  margin-top: calc(43.6646 * var(--u));
+  margin-left: calc(15.0989 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.797 * var(--u));
+}
+
+.ui-ux-skills {
+  width: 12.1863%;
+  margin-top: calc(43.6646 * var(--u));
+  margin-left: calc(41.9605 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.797 * var(--u));
+}
+
+.visual-design-skills {
+  width: 33.1238%;
+  margin-top: calc(43.6646 * var(--u));
+  margin-right: calc(5.9314 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.797 * var(--u));
+}
+
+.figma-photoshop-illustrator-indesign {
+  width: 14.8425%;
+  margin-top: calc(49.5557 * var(--u));
+  margin-left: calc(15.0989 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.406 * var(--u));
+}
+
+.touch-designer-rive-claude-code {
+  width: 14.8425%;
+  margin-top: calc(49.5557 * var(--u));
+  margin-left: calc(25.7983 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.406 * var(--u));
+}
+
+.user-research-usability-testing-wireframing {
+  width: 14.8425%;
+  margin-top: calc(49.5557 * var(--u));
+  margin-right: calc(1.2366 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.406 * var(--u));
+}
+
+.branding-layout-design-typography-advertisement {
+  width: 14.8425%;
+  margin-top: calc(49.5557 * var(--u));
+  margin-right: calc(24.1943 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.406 * var(--u));
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(264.4271 * var(--u));
+  }
+
+  .screenshot-2026-10-09-at {
+    width: 50.1069%;
+    margin-top: calc(20.9896 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    aspect-ratio: 1 / 1.2419;
+  }
+
+  .about-me {
+    width: 52.5211%;
+    margin-top: calc(9.1987 * var(--u));
+    margin-right: 0px;
+    justify-self: center;
+    font-size: calc(6.41 * var(--u));
+    text-align: center;
+  }
+
+  .my-name-is-alex-kramer {
+    width: 86.0789%;
+    margin-top: calc(98.8803 * var(--u));
+    margin-right: calc(0.0041 * var(--u));
+    justify-self: center;
+    font-size: calc(3.779 * var(--u));
+  }
+
+  .alexkramer2-ku-edu {
+    width: 86.0789%;
+    margin-top: calc(87.3397 * var(--u));
+    margin-right: calc(0.2364 * var(--u));
+    justify-self: center;
+    font-size: calc(3.779 * var(--u));
+    text-align: center;
+  }
+
+  .programs {
+    width: 50.6714%;
+    margin-top: calc(142.3118 * var(--u));
+    margin-left: calc(6.8469 * var(--u));
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .ui-ux-skills {
+    width: 60.2244%;
+    margin-top: calc(181.6067 * var(--u));
+    margin-left: calc(6.8469 * var(--u));
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .visual-design-skills {
+    width: 60.2244%;
+    margin-top: calc(220.0681 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(6.843 * var(--u));
+    justify-self: start;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .figma-photoshop-illustrator-indesign {
+    width: 35.8637%;
+    margin-top: calc(154.6515 * var(--u));
+    margin-left: calc(7.0151 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .touch-designer-rive-claude-code {
+    width: 35.8637%;
+    margin-top: calc(240.8373 * var(--u));
+    margin-left: calc(7.0152 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .user-research-usability-testing-wireframing {
+    width: 35.8637%;
+    margin-top: calc(193.9464 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(7.0172 * var(--u));
+    justify-self: start;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .branding-layout-design-typography-advertisement {
+    width: 35.8637%;
+    margin-top: calc(154.6515 * var(--u));
+    margin-right: calc(24.9479 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+}

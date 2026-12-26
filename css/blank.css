@@ -1,0 +1,765 @@
+/* FIT page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(130.9363 * var(--u));
+}
+
+.volt-smart-soccer-ball {
+  width: 37.0312%;
+  margin-top: calc(12.3303 * var(--u));
+  margin-left: calc(23.844 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.volt-is-a-smart-soccer {
+  width: 47.1875%;
+  margin-top: calc(17.3682 * var(--u));
+  margin-left: calc(23.9648 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-06-at {
+  width: 7.3539%;
+  margin-top: calc(28.6573 * var(--u));
+  margin-left: calc(26.6003 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.958;
+}
+
+.screenshot-2026-10-09-at {
+  width: 7.0423%;
+  margin-top: calc(28.6572 * var(--u));
+  margin-left: calc(42.9004 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 2.0445;
+}
+
+.screenshot-2026-10-09-at-2 {
+  width: 17.2572%;
+  margin-top: calc(30.2588 * var(--u));
+  margin-right: calc(25.6519 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.615;
+}
+
+.mobile-app-prototype {
+  width: 12.5%;
+  margin-top: calc(44.8401 * var(--u));
+  margin-left: calc(24.0625 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.mobile-launch-prototype {
+  width: 15.7812%;
+  margin-top: calc(44.8401 * var(--u));
+  margin-left: calc(38.6719 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.desktop-launch-prototype {
+  width: 15.7812%;
+  margin-top: calc(44.8401 * var(--u));
+  margin-right: calc(27.0313 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.project-statement {
+  width: 37.0312%;
+  margin-top: calc(52.4854 * var(--u));
+  margin-left: calc(23.8428 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.fit-headphones-is-a-project {
+  width: 47.1875%;
+  margin-top: calc(57.5891 * var(--u));
+  margin-left: calc(23.9636 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.solution {
+  width: 37.0312%;
+  margin-top: calc(66.2354 * var(--u));
+  margin-left: calc(23.8416 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.fit-headphones-is-a-project-2 {
+  width: 47.1875%;
+  margin-top: calc(71.3391 * var(--u));
+  margin-left: calc(23.9624 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.video-fit {
+  width: 57.6704%;
+  margin-top: calc(82.7283 * var(--u));
+  margin-right: calc(18.4875 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.7825;
+}
+
+.section-2 .stage {
+  min-height: calc(152.03 * var(--u));
+}
+
+.ai-experimentation {
+  width: 37.0312%;
+  margin-top: calc(4.2053 * var(--u));
+  margin-left: calc(23.8428 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.my-experimentation-with-ai-was {
+  width: 47.1875%;
+  margin-top: calc(9.3079 * var(--u));
+  margin-left: calc(23.9636 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.drawing {
+  width: 21.2769%;
+  margin-top: calc(20.835 * var(--u));
+  margin-left: calc(24.3884 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.989;
+}
+
+.group-215 {
+  width: 60.9635%;
+  margin-top: calc(46.8913 * var(--u));
+  margin-left: calc(23.8391 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.3488;
+}
+
+.group-244 {
+  width: 54.268%;
+  margin-top: calc(74.1553 * var(--u));
+  margin-right: calc(21.8868 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6678;
+}
+
+.example-prompt {
+  width: 37.0312%;
+  margin-top: calc(113.761 * var(--u));
+  margin-left: calc(23.8391 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.create-me-headphones-that-look {
+  width: 47.1875%;
+  margin-top: calc(116.4954 * var(--u));
+  margin-left: calc(23.8464 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.group-230 {
+  width: 54.2689%;
+  margin-top: calc(127.4366 * var(--u));
+  margin-left: calc(1.9618 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.1589;
+}
+
+.section-3 .stage {
+  min-height: calc(224.4531 * var(--u));
+}
+
+.comparison {
+  width: 37.0312%;
+  margin-top: calc(8.9099 * var(--u));
+  margin-left: calc(23.8391 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.i-took-lots-of-inspiration {
+  width: 47.1875%;
+  margin-top: calc(14.0137 * var(--u));
+  margin-left: calc(23.9588 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.group-238 {
+  width: 54.2688%;
+  margin-top: calc(21.4221 * var(--u));
+  margin-left: calc(1.9616 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.5775;
+}
+
+.group-239 {
+  width: 65.2318%;
+  margin-top: calc(55.498 * var(--u));
+  margin-left: calc(1.9616 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.3677;
+}
+
+.brand-system {
+  width: 37.0312%;
+  margin-top: calc(81.7224 * var(--u));
+  margin-left: calc(23.8464 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.fit-headphones-have-a-clean {
+  width: 47.1875%;
+  margin-top: calc(86.8249 * var(--u));
+  margin-left: calc(23.9661 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.group-247 {
+  width: 47.2952%;
+  margin-top: calc(93.1177 * var(--u));
+  margin-left: calc(23.8452 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6342;
+}
+
+.group-229 {
+  width: 47.2953%;
+  margin-top: calc(127.6037 * var(--u));
+  margin-left: calc(23.844 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.3488;
+}
+
+.group-213 {
+  width: 47.2949%;
+  margin-top: calc(147.8381 * var(--u));
+  margin-left: calc(23.8428 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.5556;
+}
+
+.fit-scan-technology {
+  width: 37.0312%;
+  margin-top: calc(178.6755 * var(--u));
+  margin-left: calc(23.844 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.with-fit-s-custom-fit {
+  width: 47.1875%;
+  margin-top: calc(183.7769 * var(--u));
+  margin-left: calc(23.9648 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.original-image {
+  width: 22.3633%;
+  margin-top: calc(191.8152 * var(--u));
+  margin-left: calc(23.8428 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.1757;
+}
+
+.section-4 .stage {
+  min-height: calc(111.4819 * var(--u));
+}
+
+.video-fit-app {
+  width: 47.2093%;
+  margin-top: calc(5.365 * var(--u));
+  margin-right: calc(4.8659 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.5515;
+}
+
+.mobile-app-and-launch-website {
+  width: 52.0312%;
+  margin-top: calc(36.5369 * var(--u));
+  margin-right: calc(0.2832 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.the-fit-mobile-app-makes {
+  width: 47.1875%;
+  margin-top: calc(41.6394 * var(--u));
+  margin-left: calc(23.9624 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-06-at-2 {
+  width: 13.0314%;
+  margin-top: calc(52.7502 * var(--u));
+  margin-left: calc(30.0562 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 2.0175;
+}
+
+.screenshot-2026-10-09-at-3 {
+  width: 13.031%;
+  margin-top: calc(52.7515 * var(--u));
+  margin-right: calc(35.6726 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 2.0175;
+}
+
+.screenshot-2026-10-09-at-4 {
+  width: 35.4288%;
+  margin-top: calc(82.8272 * var(--u));
+  margin-left: calc(30.0549 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6149;
+}
+
+.page-nav {
+  margin-top: calc(18.6182 * var(--u));
+  margin-left: calc(4.6204 * var(--u));
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(382.3036 * var(--u));
+  }
+
+  .volt-smart-soccer-ball {
+    width: 80.9018%;
+    margin-top: calc(11.5064 * var(--u));
+    margin-right: calc(-7.6803 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .volt-is-a-smart-soccer {
+    width: 65.2123%;
+    margin-top: calc(19.4952 * var(--u));
+    margin-right: calc(8.0048 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-06-at {
+    width: 16.6362%;
+    margin-top: calc(71.234 * var(--u));
+    margin-left: calc(30.5729 * var(--u));
+    aspect-ratio: 1 / 1.9571;
+  }
+
+  .screenshot-2026-10-09-at {
+    width: 15.9214%;
+    margin-top: calc(71.234 * var(--u));
+    margin-right: calc(15.8253 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 2.0447;
+  }
+
+  .screenshot-2026-10-09-at-2 {
+    width: 47.4042%;
+    margin-top: calc(129.984 * var(--u));
+    margin-right: calc(18.762 * var(--u));
+  }
+
+  .mobile-app-prototype {
+    width: 23.7103%;
+    margin-top: calc(107.6522 * var(--u));
+    margin-left: calc(27.0353 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .mobile-launch-prototype {
+    width: 25.609%;
+    margin-top: calc(107.6522 * var(--u));
+    margin-right: calc(10.625 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .desktop-launch-prototype {
+    width: 32.0353%;
+    margin-top: calc(165.3445 * var(--u));
+    margin-right: calc(26.4463 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .project-statement {
+    width: 80.9018%;
+    margin-top: calc(178.125 * var(--u));
+    margin-right: calc(-7.6803 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .fit-headphones-is-a-project {
+    width: 65.2123%;
+    margin-top: calc(188.6138 * var(--u));
+    margin-right: calc(7.8726 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .solution {
+    width: 80.9018%;
+    margin-top: calc(235.4647 * var(--u));
+    margin-right: calc(-7.8045 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .fit-headphones-is-a-project-2 {
+    width: 65.2123%;
+    margin-top: calc(245.9535 * var(--u));
+    margin-right: calc(7.7484 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .video-fit {
+    width: 62.168%;
+    margin-top: calc(309.2966 * var(--u));
+    margin-right: calc(10.8253 * var(--u));
+  }
+
+  .section-2 .stage {
+    min-height: calc(298.2813 * var(--u));
+  }
+
+  .ai-experimentation {
+    width: 80.9018%;
+    margin-top: calc(15.2203 * var(--u));
+    margin-right: calc(-4.8597 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .my-experimentation-with-ai-was {
+    width: 65.2123%;
+    margin-top: calc(25.4567 * var(--u));
+    margin-right: calc(10.8254 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .drawing {
+    width: 41.5076%;
+    margin-top: calc(83.5577 * var(--u));
+    margin-left: calc(24.391 * var(--u));
+    aspect-ratio: 1 / 0.9889;
+  }
+
+  .group-215 {
+    width: 65.2973%;
+    margin-top: calc(129.8277 * var(--u));
+    margin-right: calc(10.8574 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.3487;
+  }
+
+  .group-244 {
+    width: 65.1384%;
+    margin-top: calc(158.0008 * var(--u));
+    margin-right: calc(11.0177 * var(--u));
+    aspect-ratio: 1 / 0.6677;
+  }
+
+  .example-prompt {
+    width: 80.9018%;
+    margin-top: calc(209.1426 * var(--u));
+    margin-right: calc(-4.7477 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .create-me-headphones-that-look {
+    width: 65.2123%;
+    margin-top: calc(216.4785 * var(--u));
+    margin-right: calc(10.9174 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .group-230 {
+    width: 65.3088%;
+    margin-top: calc(271.0256 * var(--u));
+    margin-right: calc(10.8369 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.1588;
+  }
+
+  .section-3 .stage {
+    min-height: calc(447.0393 * var(--u));
+  }
+
+  .comparison {
+    width: 80.9018%;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .i-took-lots-of-inspiration {
+    width: 65.2123%;
+    margin-top: calc(19.1387 * var(--u));
+    margin-right: calc(10.8254 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .group-238 {
+    width: 62.1464%;
+    margin-top: calc(56.4061 * var(--u));
+    margin-right: calc(14.0144 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.5774;
+  }
+
+  .group-239 {
+    width: 78.5013%;
+    margin-top: calc(96.282 * var(--u));
+    margin-right: calc(5.8333 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+  }
+
+  .brand-system {
+    width: 80.9018%;
+    margin-top: calc(132.2877 * var(--u));
+    margin-right: calc(-4.7395 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .fit-headphones-have-a-clean {
+    width: 65.2123%;
+    margin-top: calc(142.7726 * var(--u));
+    margin-right: calc(10.8213 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .group-247 {
+    width: 65.3088%;
+    margin-top: calc(196.4103 * var(--u));
+    margin-right: calc(10.8533 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.6343;
+  }
+
+  .group-229 {
+    width: 65.3088%;
+    margin-top: calc(243.8461 * var(--u));
+    margin-right: calc(10.8533 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+  }
+
+  .group-213 {
+    width: 65.3088%;
+    margin-top: calc(271.7949 * var(--u));
+    margin-right: calc(10.8574 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+  }
+
+  .fit-scan-technology {
+    width: 80.9018%;
+    margin-top: calc(319.387 * var(--u));
+    margin-right: calc(-4.7356 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .with-fit-s-custom-fit {
+    width: 65.2123%;
+    margin-top: calc(330.1322 * var(--u));
+    margin-right: calc(10.8494 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .original-image {
+    width: 43.7335%;
+    margin-top: calc(381.5023 * var(--u));
+    margin-right: calc(32.3203 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 1.1756;
+  }
+
+  .section-4 .stage {
+    min-height: calc(242.8846 * var(--u));
+  }
+
+  .video-fit-app {
+    width: 65.3161%;
+    margin-top: calc(9.7195 * var(--u));
+    margin-right: calc(10.7251 * var(--u));
+    justify-self: end;
+  }
+
+  .mobile-app-and-launch-website {
+    width: 80.9018%;
+    margin-top: calc(53.1972 * var(--u));
+    margin-right: calc(-4.8518 * var(--u));
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .the-fit-mobile-app-makes {
+    width: 65.2123%;
+    margin-top: calc(71.3823 * var(--u));
+    margin-right: calc(10.8254 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-06-at-2 {
+    width: 24.7395%;
+    margin-top: calc(134.4592 * var(--u));
+    margin-left: calc(23.9464 * var(--u));
+  }
+
+  .screenshot-2026-10-09-at-3 {
+    width: 24.4084%;
+    margin-top: calc(134.4592 * var(--u));
+    margin-right: calc(10.8254 * var(--u));
+    aspect-ratio: 1 / 2.0445;
+  }
+
+  .screenshot-2026-10-09-at-4 {
+    width: 65.3088%;
+    margin-top: calc(193.3374 * var(--u));
+    margin-right: calc(10.7292 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.615;
+  }
+
+  .page-nav {
+    margin-top: calc(34.8397 * var(--u));
+    margin-left: calc(2.7604 * var(--u));
+  }
+}

@@ -1,0 +1,719 @@
+/* Home page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(54.6582 * var(--u));
+}
+
+.hey-i-m-alex {
+  width: 38.5132%;
+  margin-top: calc(18.2605 * var(--u));
+  margin-right: calc(1.9959 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(3.906 * var(--u));
+  color: #2e1b07;
+}
+
+.ui-ux-designer {
+  width: 32.4976%;
+  margin-top: calc(23.9661 * var(--u));
+  margin-right: calc(8.0127 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-weight: 700;
+  font-size: calc(1.719 * var(--u));
+  color: #ac8a43;
+}
+
+.time-is-precious-my-mission {
+  width: 33.7476%;
+  margin-top: calc(30.3491 * var(--u));
+  margin-right: calc(6.7627 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.406 * var(--u));
+  color: #2e1b07;
+}
+
+.light-green-k-logo {
+  width: 71.9818%;
+  margin-top: calc(-1.9263 * var(--u));
+  margin-left: calc(-6.8274 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6917;
+}
+
+.lighter-green {
+  width: 71.9818%;
+  margin-top: calc(-1.9263 * var(--u));
+  margin-left: calc(-6.8274 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6917;
+}
+
+.green {
+  width: 71.9818%;
+  margin-top: calc(-1.9263 * var(--u));
+  margin-left: calc(-6.8274 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6917;
+}
+
+.brown {
+  width: 71.9818%;
+  margin-top: calc(-1.9263 * var(--u));
+  margin-left: calc(-6.8274 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6917;
+}
+
+.less-dark-brownk-logo {
+  width: 71.9818%;
+  margin-top: calc(-1.9263 * var(--u));
+  margin-left: calc(-6.8274 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6917;
+}
+
+.dark-brown-k-logo {
+  width: 71.9818%;
+  margin-top: calc(-1.9263 * var(--u));
+  margin-left: calc(-6.8274 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6917;
+}
+
+.light-green-k-logo-2 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6666;
+  display: none;
+}
+
+.lighter-green-2 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6666;
+  display: none;
+}
+
+.green-2 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6666;
+  display: none;
+}
+
+.brown-2 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6666;
+  display: none;
+}
+
+.less-dark-brownk-logo-2 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6666;
+  display: none;
+}
+
+.dark-brown-k-logo-2 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6666;
+  display: none;
+}
+
+.section-2 .stage {
+  min-height: calc(60.1538 * var(--u));
+}
+
+.die-up {
+  width: 39.9194%;
+  margin-top: calc(12.2937 * var(--u));
+  margin-left: calc(7.0654 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.516 * var(--u));
+  color: #2e1b07;
+}
+
+.die-up-is-a-mobile {
+  width: 34.6851%;
+  margin-top: calc(23.3899 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.406 * var(--u));
+  color: #2e1b07;
+}
+
+.video-die-up {
+  width: 55.8899%;
+  margin-top: calc(7.3279 * var(--u));
+  margin-right: calc(3.606 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.7034;
+}
+
+.see-more {
+  width: 32.4976%;
+  margin-top: calc(36.1304 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-weight: 700;
+  font-size: calc(1.719 * var(--u));
+  color: #ac8a43;
+}
+
+.section-3 .stage {
+  min-height: calc(60.1538 * var(--u));
+}
+
+.volt-smart-soccer-ball {
+  width: 39.9194%;
+  margin-top: calc(12.2937 * var(--u));
+  margin-left: calc(7.0654 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.516 * var(--u));
+  color: #2e1b07;
+}
+
+.video-volt {
+  width: 54.7519%;
+  margin-right: calc(1.7798 * var(--u));
+  align-self: center;
+  justify-self: end;
+  aspect-ratio: 1 / 0.7825;
+}
+
+.volt-is-a-smart-soccer {
+  width: 34.6851%;
+  margin-top: calc(23.3899 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.406 * var(--u));
+  color: #2e1b07;
+}
+
+.see-more-2 {
+  width: 32.4976%;
+  margin-top: calc(36.1304 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-weight: 700;
+  font-size: calc(1.719 * var(--u));
+  color: #ac8a43;
+}
+
+.section-4 .stage {
+  min-height: calc(59.9182 * var(--u));
+}
+
+.fit-headphones {
+  width: 34.6851%;
+  margin-top: calc(15.3394 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.516 * var(--u));
+  color: #2e1b07;
+}
+
+.fit-headphones-provide-a-solution {
+  width: 34.6851%;
+  margin-top: calc(21.6589 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.406 * var(--u));
+  color: #2e1b07;
+}
+
+.see-more-3 {
+  width: 32.4976%;
+  margin-top: calc(35.9741 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-weight: 700;
+  font-size: calc(1.719 * var(--u));
+  color: #ac8a43;
+}
+
+.video-fit {
+  width: 54.751%;
+  margin-right: calc(1.7798 * var(--u));
+  align-self: center;
+  justify-self: end;
+  aspect-ratio: 1 / 0.7825;
+}
+
+.section-5 .stage {
+  min-height: calc(54.9206 * var(--u));
+}
+
+.closet {
+  width: 34.6851%;
+  margin-top: calc(15.2234 * var(--u));
+  margin-left: calc(4.8609 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.516 * var(--u));
+  color: #2e1b07;
+}
+
+.closet-is-a-thrifting-app {
+  width: 34.6851%;
+  margin-top: calc(21.543 * var(--u));
+  margin-left: calc(4.8609 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.406 * var(--u));
+  color: #2e1b07;
+}
+
+.see-more-4 {
+  width: 32.4976%;
+  margin-top: calc(35.8581 * var(--u));
+  margin-left: calc(4.8609 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-weight: 700;
+  font-size: calc(1.719 * var(--u));
+  color: #ac8a43;
+}
+
+.project-in-progress {
+  width: 35.8093%;
+  margin-right: calc(13.9698 * var(--u));
+  align-self: center;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6665;
+}
+
+.project-in-progress-2 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 1;
+  display: none;
+}
+
+.section-6 .stage {
+  min-height: calc(54.9206 * var(--u));
+}
+
+.employ {
+  width: 34.6851%;
+  margin-top: calc(15.2234 * var(--u));
+  margin-left: calc(4.8609 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.516 * var(--u));
+  color: #2e1b07;
+}
+
+.employ-is-a-chrome-extension {
+  width: 34.6851%;
+  margin-top: calc(21.543 * var(--u));
+  margin-left: calc(4.8609 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.406 * var(--u));
+  color: #2e1b07;
+}
+
+.see-more-5 {
+  width: 32.4976%;
+  margin-top: calc(35.8581 * var(--u));
+  margin-left: calc(4.8609 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-weight: 700;
+  font-size: calc(1.719 * var(--u));
+  color: #ac8a43;
+}
+
+.logo-2 {
+  width: 23.5828%;
+  margin-right: calc(20.083 * var(--u));
+  margin-bottom: calc(0.8918 * var(--u));
+  align-self: center;
+  justify-self: end;
+  aspect-ratio: 1 / 1;
+}
+
+.project-in-progress-3 {
+  width: 22.6849%;
+  align-self: center;
+  justify-self: center;
+  aspect-ratio: 1 / 1;
+  display: none;
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(164.9599 * var(--u));
+  }
+
+  .hey-i-m-alex {
+    width: 51.9752%;
+    margin-top: calc(107.2277 * var(--u));
+    margin-right: calc(0.1323 * var(--u));
+    justify-self: center;
+    font-size: calc(7.179 * var(--u));
+    text-align: center;
+  }
+
+  .ui-ux-designer {
+    width: 38.129%;
+    margin-top: calc(120.3005 * var(--u));
+    margin-right: calc(0.1323 * var(--u));
+    justify-self: center;
+    font-size: calc(4.615 * var(--u));
+    text-align: center;
+  }
+
+  .time-is-precious-my-mission {
+    width: 73.77%;
+    margin-top: calc(132.9087 * var(--u));
+    margin-right: calc(0.1323 * var(--u));
+    justify-self: center;
+    font-size: calc(4.615 * var(--u));
+    text-align: center;
+  }
+
+  .light-green-k-logo {
+    margin-top: 0px;
+    margin-left: calc(0.2044 * var(--u));
+    justify-self: center;
+    aspect-ratio: 1 / 1;
+    display: none;
+  }
+
+  .lighter-green {
+    margin-top: calc(23.5697 * var(--u));
+    margin-left: calc(11.1679 * var(--u));
+    aspect-ratio: 1 / 1;
+    display: none;
+  }
+
+  .green {
+    margin-top: calc(35.3205 * var(--u));
+    margin-right: calc(0.3046 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    aspect-ratio: 1 / 1;
+    display: none;
+  }
+
+  .brown {
+    margin-top: calc(38.9544 * var(--u));
+    margin-left: calc(0.2003 * var(--u));
+    justify-self: center;
+    aspect-ratio: 1 / 1;
+    display: none;
+  }
+
+  .less-dark-brownk-logo {
+    margin-top: calc(61.6105 * var(--u));
+    margin-left: calc(0.2044 * var(--u));
+    justify-self: center;
+    aspect-ratio: 1 / 1;
+    display: none;
+  }
+
+  .dark-brown-k-logo {
+    margin-top: calc(79.4672 * var(--u));
+    margin-right: calc(0.3046 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    aspect-ratio: 1 / 1;
+    display: none;
+  }
+
+  .light-green-k-logo-2 {
+    width: 93.8381%;
+    margin-top: calc(3.4536 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 1;
+    display: block;
+    --drift: 50px;
+  }
+
+  .lighter-green-2 {
+    width: 93.8381%;
+    margin-top: calc(3.4536 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 1;
+    display: block;
+    --drift: 40px;
+  }
+
+  .green-2 {
+    width: 93.8381%;
+    margin-top: calc(3.4536 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 1;
+    display: block;
+    --drift: 30px;
+  }
+
+  .brown-2 {
+    width: 93.8381%;
+    margin-top: calc(3.4536 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 1;
+    display: block;
+    --drift: 20px;
+  }
+
+  .less-dark-brownk-logo-2 {
+    width: 93.8381%;
+    margin-top: calc(3.4536 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 1;
+    display: block;
+    --drift: 10px;
+  }
+
+  .dark-brown-k-logo-2 {
+    width: 93.8381%;
+    margin-top: calc(3.4536 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 1;
+    display: block;
+  }
+
+  .section-2 .stage {
+    min-height: calc(166.4664 * var(--u));
+  }
+
+  .die-up {
+    width: 80.9455%;
+    margin-top: calc(18.6979 * var(--u));
+    margin-right: calc(10.2003 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.179 * var(--u));
+  }
+
+  .die-up-is-a-mobile {
+    width: 80.9495%;
+    margin-top: calc(31.0818 * var(--u));
+    margin-right: calc(1.3382 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(3.779 * var(--u));
+  }
+
+  .video-die-up {
+    width: 96.5563%;
+    margin-top: calc(60.9736 * var(--u));
+    margin-right: 0px;
+    justify-self: center;
+  }
+
+  .see-more {
+    width: 80.7893%;
+    margin-top: calc(152.7285 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(4.615 * var(--u));
+    text-align: center;
+  }
+
+  .section-3 .stage {
+    min-height: calc(170.8253 * var(--u));
+  }
+
+  .volt-smart-soccer-ball {
+    width: 80.9455%;
+    margin-top: calc(18.6979 * var(--u));
+    margin-right: calc(10.2003 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(7.179 * var(--u));
+  }
+
+  .video-volt {
+    width: 114.115%;
+    margin-top: calc(68.8182 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(-7.4767 * var(--u));
+    align-self: start;
+    justify-self: start;
+  }
+
+  .volt-is-a-smart-soccer {
+    width: 80.9495%;
+    margin-top: calc(31.0818 * var(--u));
+    margin-right: calc(1.3382 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(3.779 * var(--u));
+  }
+
+  .see-more-2 {
+    width: 80.7893%;
+    margin-top: calc(158.113 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(4.615 * var(--u));
+    text-align: center;
+  }
+
+  .section-4 .stage {
+    min-height: calc(167.0433 * var(--u));
+  }
+
+  .fit-headphones {
+    width: 80.9816%;
+    margin-top: calc(17.6444 * var(--u));
+    margin-right: calc(1.3141 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(7.179 * var(--u));
+  }
+
+  .fit-headphones-provide-a-solution {
+    width: 80.9776%;
+    margin-top: calc(29.6074 * var(--u));
+    margin-right: calc(0.8974 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(3.779 * var(--u));
+  }
+
+  .see-more-3 {
+    width: 80.9776%;
+    margin-top: calc(155.0562 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(4.615 * var(--u));
+    text-align: center;
+  }
+
+  .video-fit {
+    width: 96.7875%;
+    margin-top: calc(72.0792 * var(--u));
+    margin-right: 0px;
+    align-self: start;
+    justify-self: center;
+  }
+
+  .section-5 .stage {
+    min-height: calc(129.2348 * var(--u));
+  }
+
+  .closet {
+    width: 80.9455%;
+    margin-top: calc(18.0369 * var(--u));
+    margin-left: calc(9.0626 * var(--u));
+    font-size: calc(7.179 * var(--u));
+  }
+
+  .closet-is-a-thrifting-app {
+    width: 80.9495%;
+    margin-top: calc(30.5148 * var(--u));
+    margin-right: calc(0.8654 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(3.779 * var(--u));
+  }
+
+  .see-more-4 {
+    width: 80.8854%;
+    margin-top: calc(118.4215 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(4.615 * var(--u));
+    text-align: center;
+  }
+
+  .project-in-progress {
+    width: 42.5666%;
+    display: none;
+  }
+
+  .project-in-progress-2 {
+    width: 66.234%;
+    margin-top: calc(70.7532 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 0.6665;
+    display: block;
+  }
+
+  .section-6 .stage {
+    min-height: calc(129.2348 * var(--u));
+  }
+
+  .employ {
+    width: 80.9455%;
+    margin-top: calc(18.0369 * var(--u));
+    margin-left: calc(9.0626 * var(--u));
+    font-size: calc(7.179 * var(--u));
+  }
+
+  .employ-is-a-chrome-extension {
+    width: 80.9495%;
+    margin-top: calc(30.5148 * var(--u));
+    margin-right: calc(0.8654 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(3.779 * var(--u));
+  }
+
+  .see-more-5 {
+    width: 80.8854%;
+    margin-top: calc(118.4215 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    font-size: calc(4.615 * var(--u));
+    text-align: center;
+  }
+
+  .logo-2 {
+    width: 42.5666%;
+    aspect-ratio: 1 / 0.6665;
+    display: none;
+  }
+
+  .project-in-progress-3 {
+    width: 66.234%;
+    margin-top: calc(70.7532 * var(--u));
+    align-self: start;
+    aspect-ratio: 1 / 0.6665;
+    display: block;
+  }
+}

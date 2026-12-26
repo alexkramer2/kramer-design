@@ -1,0 +1,144 @@
+/* Metro Milano page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 {
+  background: #000;
+}
+
+.section-1 .stage {
+  min-height: calc(49.5313 * var(--u));
+}
+
+.metro-milano {
+  width: 37.0312%;
+  margin-top: calc(7.3242 * var(--u));
+  margin-left: calc(9.7961 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+  color: #ffffff;
+}
+
+.metro-milano-is-an-extension {
+  width: 37.0312%;
+  margin-top: calc(12.7148 * var(--u));
+  margin-left: calc(9.7961 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #ffffff;
+}
+
+.image-4-29-26-at {
+  width: 8.5461%;
+  margin-top: calc(27.3438 * var(--u));
+  margin-left: calc(17.2278 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.9339;
+}
+
+.project-in-progress-2 {
+  width: 22.6849%;
+  margin-top: calc(26.5552 * var(--u));
+  margin-left: calc(9.7949 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6666;
+}
+
+.mobile-app-prototype {
+  width: 12.5%;
+  margin-top: calc(44.939 * var(--u));
+  margin-left: calc(15.2515 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(1.172 * var(--u));
+  color: #ffffff;
+  text-align: center;
+}
+
+.metro-milano-record {
+  width: 23.6987%;
+  margin-top: calc(9.4336 * var(--u));
+  margin-right: calc(9.7961 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.9987;
+}
+
+.section-2 {
+  background: #000;
+}
+
+.section-2 .stage {
+  min-height: calc(70.7813 * var(--u));
+}
+
+.higher-quality-2-phonees {
+  width: 55.6061%;
+  margin-top: calc(3.9063 * var(--u));
+  margin-right: calc(4.762 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6665;
+}
+
+.project-statement {
+  width: 32.6514%;
+  margin-top: calc(14.1016 * var(--u));
+  margin-left: calc(9.7498 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(2.734 * var(--u));
+  color: #ffffff;
+}
+
+.i-was-able-to-travel {
+  width: 32.6514%;
+  margin-top: calc(18.3899 * var(--u));
+  margin-left: calc(9.6289 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+  color: #ffffff;
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .metro-milano {
+    width: 80.9018%;
+    font-size: calc(7.282 * var(--u));
+  }
+
+  .metro-milano-is-an-extension {
+    width: 43.4175%;
+    font-size: calc(2.318 * var(--u));
+  }
+
+  .image-4-29-26-at {
+    width: 20.2178%;
+  }
+
+  .mobile-app-prototype {
+    width: 37.0103%;
+    font-size: calc(3.037 * var(--u));
+  }
+
+  .metro-milano-record {
+    width: 26.389%;
+    aspect-ratio: 1 / 0.9986;
+  }
+
+  .project-statement {
+    width: 32.6522%;
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .i-was-able-to-travel {
+    width: 41.883%;
+    font-size: calc(2.308 * var(--u));
+  }
+}

@@ -1,0 +1,288 @@
+/* Junk Drawer page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(39.0625 * var(--u));
+}
+
+.junk-drawer {
+  width: 37.0312%;
+  margin-top: calc(6.6431 * var(--u));
+  margin-left: calc(9.8438 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.this-is-my-collection-of {
+  width: 37.0312%;
+  margin-top: calc(12.345 * var(--u));
+  margin-left: calc(9.8438 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.094 * var(--u));
+}
+
+.dark-brown-k-logo {
+  width: 67.7801%;
+  margin-top: calc(-0.8813 * var(--u));
+  margin-right: calc(-4.679 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6917;
+}
+
+.section-2 .stage {
+  min-height: calc(303.6706 * var(--u));
+}
+
+.fit-mockup {
+  width: 46.416%;
+  margin-top: calc(2.7393 * var(--u));
+  margin-left: calc(2.9688 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.647;
+}
+
+.computer-mockup-1 {
+  width: 46.416%;
+  margin-top: calc(2.7393 * var(--u));
+  margin-right: calc(2.7954 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.647;
+}
+
+.soundcloud-screens-mockup-iphones {
+  width: 46.416%;
+  margin-top: calc(37.3486 * var(--u));
+  margin-left: calc(2.9688 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.647;
+}
+
+.rendezvous-mockup-1 {
+  width: 46.416%;
+  margin-top: calc(37.3474 * var(--u));
+  margin-right: calc(2.5684 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.647;
+}
+
+.n1-typography {
+  width: 17.5288%;
+  margin-top: calc(74.2358 * var(--u));
+  margin-left: calc(3.3447 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.2941;
+}
+
+.n2-photography {
+  width: 17.5281%;
+  margin-top: calc(74.2358 * var(--u));
+  margin-left: calc(21.7029 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.2941;
+}
+
+.compressedimage {
+  width: 17.5281%;
+  margin-top: calc(74.2358 * var(--u));
+  margin-left: calc(39.8279 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.2941;
+}
+
+.final-poster-for-print {
+  width: 38.9437%;
+  margin-top: calc(74.2358 * var(--u));
+  margin-right: calc(2.1716 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 1.5;
+}
+
+.poster {
+  width: 30.0652%;
+  margin-top: calc(98.2666 * var(--u));
+  margin-left: calc(3.3447 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.5022;
+}
+
+.photo-4 {
+  width: 21.8628%;
+  margin-top: calc(98.2666 * var(--u));
+  margin-left: calc(35.4541 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.photo-2 {
+  width: 21.8628%;
+  margin-top: calc(121.4795 * var(--u));
+  margin-left: calc(35.4541 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.final-golden-ratio-poster-no {
+  width: 38.9501%;
+  margin-top: calc(133.4582 * var(--u));
+  margin-right: calc(2.1655 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 1.2941;
+}
+
+.mattress-store-cover-v2 {
+  width: 26.1035%;
+  margin-top: calc(144.6045 * var(--u));
+  margin-left: calc(3.3191 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.sitting-down-1-cover-v5 {
+  width: 26.1035%;
+  margin-top: calc(144.6045 * var(--u));
+  margin-left: calc(31.2122 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.final-cover-v4 {
+  width: 26.1035%;
+  margin-top: calc(172.3389 * var(--u));
+  margin-left: calc(3.3191 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.final-trick-or-treat {
+  width: 26.1035%;
+  margin-top: calc(172.3389 * var(--u));
+  margin-left: calc(31.2122 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.spread-mockup-3 {
+  width: 38.9385%;
+  margin-top: calc(185.1733 * var(--u));
+  margin-right: calc(2.24 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6816;
+}
+
+.server-movie-poster-01 {
+  width: 23.6821%;
+  margin-top: calc(200.1575 * var(--u));
+  margin-left: calc(4.5313 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.7777;
+}
+
+.self-portrait-poster {
+  width: 25.9884%;
+  margin-top: calc(200.1575 * var(--u));
+  margin-left: calc(31.3281 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.2982;
+}
+
+.presentation-page-4 {
+  width: 38.938%;
+  margin-top: calc(213.1946 * var(--u));
+  margin-right: calc(2.24 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.5625;
+}
+
+.alex-kramer-family-crest-poster {
+  width: 26.0173%;
+  margin-top: calc(235.0952 * var(--u));
+  margin-left: calc(31.2988 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.2975;
+}
+
+.ai-file-8-olympic-icons {
+  width: 38.9103%;
+  margin-top: calc(240.3296 * var(--u));
+  margin-right: calc(2.2376 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6475;
+}
+
+.high-hopes-final-v1 {
+  width: 26.1035%;
+  margin-top: calc(243.8232 * var(--u));
+  margin-left: calc(3.3179 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1;
+}
+
+.pg-1-2-full-page {
+  width: 46.416%;
+  margin-top: calc(272.4268 * var(--u));
+  margin-left: calc(2.9688 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.647;
+}
+
+.page-3-4-full-page {
+  width: 46.416%;
+  margin-top: calc(272.4268 * var(--u));
+  margin-right: calc(3.5815 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.6471;
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(62.3958 * var(--u));
+  }
+
+  .junk-drawer {
+    width: 80.9018%;
+    font-size: calc(7.179 * var(--u));
+  }
+
+  .this-is-my-collection-of {
+    width: 65.9816%;
+    margin-top: calc(18.4295 * var(--u));
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .dark-brown-k-logo {
+    width: 71.9818%;
+    aspect-ratio: 1 / 1;
+    display: none;
+  }
+}

@@ -1,0 +1,983 @@
+/* Die Up page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(113.5156 * var(--u));
+}
+
+.die-up {
+  width: 37.0312%;
+  margin-top: calc(8.0469 * var(--u));
+  margin-left: calc(26.344 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.die-up-is-a-mobile {
+  width: 47.1875%;
+  margin-top: calc(14.1968 * var(--u));
+  margin-left: calc(0.1221 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-11-at {
+  width: 8.1372%;
+  margin-top: calc(26.9019 * var(--u));
+  margin-left: calc(31.128 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 2.0309;
+}
+
+.mobile-game {
+  width: 12.5%;
+  margin-top: calc(45.8594 * var(--u));
+  margin-left: calc(28.9453 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.objective {
+  width: 37.0312%;
+  margin-top: calc(54.8535 * var(--u));
+  margin-left: calc(25.6488 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.the-objective-of-this-project {
+  width: 48.6719%;
+  margin-top: calc(60.6921 * var(--u));
+  margin-left: calc(0.0306 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.video-die-up {
+  width: 71.2807%;
+  margin-right: calc(9.2944 * var(--u));
+  align-self: end;
+  justify-self: end;
+  aspect-ratio: 1 / 0.5515;
+}
+
+.section-2 .stage {
+  min-height: calc(114.9988 * var(--u));
+}
+
+.comparison {
+  width: 37.0312%;
+  margin-top: calc(6.7285 * var(--u));
+  margin-left: calc(25.6445 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.in-my-research-i-could {
+  width: 48.6719%;
+  margin-top: calc(12.5659 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.swipe-animation {
+  width: 37.0312%;
+  margin-top: calc(21.6797 * var(--u));
+  margin-left: calc(25.6836 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.the-swipe-animation-is-for {
+  width: 48.6719%;
+  margin-top: calc(24.3628 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-08-at {
+  width: 14.4852%;
+  margin-top: calc(33.2984 * var(--u));
+  margin-left: calc(25.6445 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.0018;
+}
+
+.accuracy-animation {
+  width: 37.0312%;
+  margin-top: calc(51.1328 * var(--u));
+  margin-left: calc(25.6823 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.the-accuracy-animation-is-for {
+  width: 48.6719%;
+  margin-top: calc(53.8159 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-08-at-2 {
+  width: 21.9202%;
+  margin-top: calc(61.5406 * var(--u));
+  margin-left: calc(25.6823 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.5472;
+}
+
+.catch-animation {
+  width: 37.0312%;
+  margin-top: calc(76.6797 * var(--u));
+  margin-left: calc(25.6799 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.the-catch-animation-appears-when {
+  width: 48.6719%;
+  margin-top: calc(79.3628 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-08-at-3 {
+  width: 25.9047%;
+  margin-top: calc(86.6187 * var(--u));
+  margin-left: calc(25.6799 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.722;
+}
+
+.screenshot-2026-10-08-at-4 {
+  width: 14.4849%;
+  margin-top: calc(33.2984 * var(--u));
+  margin-right: calc(40.105 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 1.0018;
+}
+
+.screenshot-2026-10-08-at-5 {
+  width: 21.9202%;
+  margin-top: calc(61.521 * var(--u));
+  margin-right: calc(26.1475 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.5472;
+}
+
+.screenshot-2026-10-08-at-6 {
+  width: 14.4849%;
+  margin-top: calc(33.2984 * var(--u));
+  margin-right: calc(20.4956 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 1.0018;
+}
+
+.section-3 .stage {
+  min-height: calc(252.9675 * var(--u));
+}
+
+.prompts {
+  width: 37.0312%;
+  margin-top: calc(6.3391 * var(--u));
+  margin-left: calc(25.6445 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.creating-this-game-gave-me {
+  width: 48.6719%;
+  margin-top: calc(12.1753 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.n1st-prompts {
+  width: 37.0312%;
+  margin-top: calc(19.4153 * var(--u));
+  margin-left: calc(25.6788 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.my-first-couple-of-prompts {
+  width: 48.6719%;
+  margin-top: calc(22.1753 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-12-at {
+  width: 48.6724%;
+  margin-top: calc(30.8142 * var(--u));
+  margin-right: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.5495;
+}
+
+.n2nd-prompts {
+  width: 37.0312%;
+  margin-top: calc(60.6653 * var(--u));
+  margin-left: calc(25.6788 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.my-second-round-of-prompts {
+  width: 48.6719%;
+  margin-top: calc(63.4253 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-12-at-2 {
+  width: 48.6719%;
+  margin-top: calc(75.5798 * var(--u));
+  margin-right: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.5978;
+}
+
+.n3rd-prompts {
+  width: 37.0312%;
+  margin-top: calc(108.0091 * var(--u));
+  margin-left: calc(25.6788 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.after-these-failed-attempts-to {
+  width: 48.6719%;
+  margin-top: calc(110.8472 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-12-at-3 {
+  width: 43.7691%;
+  margin-top: calc(127.8101 * var(--u));
+  margin-right: calc(0.0403 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6437;
+}
+
+.interactive-prompts {
+  width: 37.0312%;
+  margin-top: calc(160.1966 * var(--u));
+  margin-left: calc(25.6788 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.for-any-assets-with-movement {
+  width: 48.6719%;
+  margin-top: calc(163.0347 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-12-at-4 {
+  width: 43.7683%;
+  margin-top: calc(173.5132 * var(--u));
+  margin-right: calc(0.0403 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.7001;
+}
+
+.animation-prompts {
+  width: 37.0312%;
+  margin-top: calc(208.1653 * var(--u));
+  margin-left: calc(25.6788 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.for-animations-in-the-game {
+  width: 48.6719%;
+  margin-top: calc(211.0034 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.video-die-up-tutorial {
+  width: 12.875%;
+  margin-top: calc(220.9827 * var(--u));
+  margin-left: calc(0.0378 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 2;
+}
+
+.section-4 .stage {
+  min-height: calc(214.2163 * var(--u));
+}
+
+.brand-kit {
+  width: 37.0312%;
+  margin-top: calc(5.4688 * var(--u));
+  margin-left: calc(25.6836 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.i-chose-to-go-in {
+  width: 48.6719%;
+  margin-top: calc(10.9253 * var(--u));
+  margin-left: calc(0.0378 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-12-at-5 {
+  width: 48.6682%;
+  margin-top: calc(19.1089 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.7022;
+}
+
+.start-screens {
+  width: 37.0312%;
+  margin-top: calc(56.9128 * var(--u));
+  margin-left: calc(25.6818 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.the-start-screen-has-three {
+  width: 48.6719%;
+  margin-top: calc(62.1363 * var(--u));
+  margin-left: calc(0.0415 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-12-at-6 {
+  width: 48.6683%;
+  margin-top: calc(70.1941 * var(--u));
+  margin-left: calc(0.0378 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6816;
+}
+
+.play-screens {
+  width: 37.0312%;
+  margin-top: calc(105.5054 * var(--u));
+  margin-left: calc(25.6812 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.the-play-screens-have-big {
+  width: 48.6719%;
+  margin-top: calc(110.73 * var(--u));
+  margin-left: calc(0.0391 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-12-at-7 {
+  width: 48.6682%;
+  margin-top: calc(118.7866 * var(--u));
+  margin-left: calc(0.0378 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6816;
+}
+
+.physical-object {
+  width: 37.0312%;
+  margin-top: calc(155.6616 * var(--u));
+  margin-left: calc(25.6812 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.we-were-also-challenged-with {
+  width: 48.6719%;
+  margin-top: calc(160.8862 * var(--u));
+  margin-left: calc(0.0415 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.screenshot-2026-10-13-at {
+  width: 48.6682%;
+  margin-top: calc(169.9597 * var(--u));
+  margin-left: calc(0.0378 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6816;
+}
+
+.page-nav {
+  margin-top: calc(11.7541 * var(--u));
+  margin-left: calc(4.8547 * var(--u));
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(196.3301 * var(--u));
+  }
+
+  .die-up {
+    width: 80.9018%;
+    margin-top: calc(9.7236 * var(--u));
+    margin-right: calc(-6.5826 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .die-up-is-a-mobile {
+    width: 67.7764%;
+    margin-top: calc(20.6331 * var(--u));
+    margin-right: calc(6.5385 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-11-at {
+    width: 15.2978%;
+    margin-top: calc(58.4015 * var(--u));
+    margin-left: calc(32.8026 * var(--u));
+    aspect-ratio: 1 / 2.031;
+  }
+
+  .mobile-game {
+    width: 37.0103%;
+    margin-top: calc(94.0867 * var(--u));
+    margin-left: calc(21.9451 * var(--u));
+    font-size: calc(3.037 * var(--u));
+  }
+
+  .objective {
+    width: 80.9018%;
+    margin-top: calc(107.1595 * var(--u));
+    margin-right: calc(-6.5905 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .the-objective-of-this-project {
+    width: 67.7764%;
+    margin-top: calc(117.6123 * var(--u));
+    margin-right: calc(6.5426 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .video-die-up {
+    width: 67.586%;
+    margin-top: calc(158.7982 * var(--u));
+    margin-right: calc(6.7308 * var(--u));
+    align-self: start;
+  }
+
+  .section-2 .stage {
+    min-height: calc(382.3797 * var(--u));
+  }
+
+  .comparison {
+    width: 80.9018%;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .in-my-research-i-could {
+    width: 65.7252%;
+    margin-top: calc(17.6923 * var(--u));
+    margin-right: calc(8.6339 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .swipe-animation {
+    width: 80.9018%;
+    margin-top: calc(74.4992 * var(--u));
+    margin-right: calc(-6.5426 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .the-swipe-animation-is-for {
+    width: 65.7252%;
+    margin-top: calc(82.8205 * var(--u));
+    margin-right: calc(8.6339 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-08-at {
+    width: 19.4721%;
+    margin-top: calc(133.5536 * var(--u));
+    margin-left: calc(25.641 * var(--u));
+    aspect-ratio: 1 / 1.0015;
+  }
+
+  .accuracy-animation {
+    width: 80.9018%;
+    margin-top: calc(162.7044 * var(--u));
+    margin-right: calc(-6.5426 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .the-accuracy-animation-is-for {
+    width: 65.7252%;
+    margin-top: calc(171.0256 * var(--u));
+    margin-right: calc(8.6339 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-08-at-2 {
+    width: 50.3388%;
+    margin-top: calc(210.4608 * var(--u));
+    margin-right: calc(16.3282 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+  }
+
+  .catch-animation {
+    width: 80.9018%;
+    margin-top: calc(275.2926 * var(--u));
+    margin-right: calc(-6.5426 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .the-catch-animation-appears-when {
+    width: 65.7252%;
+    margin-top: calc(283.6139 * var(--u));
+    margin-right: calc(8.6297 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-08-at-3 {
+    width: 52.0316%;
+    margin-top: calc(329.6915 * var(--u));
+    margin-right: calc(15.561 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.7221;
+  }
+
+  .screenshot-2026-10-08-at-4 {
+    width: 19.4681%;
+    margin-top: calc(133.5536 * var(--u));
+    margin-right: calc(33.9082 * var(--u));
+    aspect-ratio: 1 / 1.0015;
+  }
+
+  .screenshot-2026-10-08-at-5 {
+    width: 50.1565%;
+    margin-top: calc(243.2413 * var(--u));
+    margin-right: calc(16.5005 * var(--u));
+    aspect-ratio: 1 / 0.5446;
+  }
+
+  .screenshot-2026-10-08-at-6 {
+    width: 19.4641%;
+    margin-top: calc(133.5536 * var(--u));
+    margin-right: calc(12.7364 * var(--u));
+    aspect-ratio: 1 / 1.0015;
+  }
+
+  .section-3 .stage {
+    min-height: calc(711.7027 * var(--u));
+  }
+
+  .prompts {
+    width: 80.9018%;
+    margin-top: calc(14.0264 * var(--u));
+    margin-right: calc(-6.5426 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .creating-this-game-gave-me {
+    width: 65.7252%;
+    margin-top: calc(24.7356 * var(--u));
+    margin-right: calc(8.6339 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .n1st-prompts {
+    width: 80.9018%;
+    margin-top: calc(62.1395 * var(--u));
+    margin-right: calc(-6.5105 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .my-first-couple-of-prompts {
+    width: 65.7252%;
+    margin-top: calc(70.6331 * var(--u));
+    margin-right: calc(8.6738 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-12-at {
+    width: 65.7059%;
+    margin-top: calc(129.8639 * var(--u));
+    margin-right: calc(8.6859 * var(--u));
+    justify-self: end;
+    aspect-ratio: 1 / 0.5494;
+  }
+
+  .n2nd-prompts {
+    width: 80.9018%;
+    margin-top: calc(169.96 * var(--u));
+    margin-right: calc(-6.5023 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .my-second-round-of-prompts {
+    width: 65.7252%;
+    margin-top: calc(178.2933 * var(--u));
+    margin-right: calc(8.6659 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-12-at-2 {
+    width: 65.6605%;
+    margin-top: calc(251.4744 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(16.8626 * var(--u));
+    aspect-ratio: 1 / 0.5977;
+  }
+
+  .n3rd-prompts {
+    width: 80.9018%;
+    margin-top: calc(293.8062 * var(--u));
+    margin-right: calc(-6.5105 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .after-these-failed-attempts-to {
+    width: 65.7252%;
+    margin-top: 0px;
+    margin-right: calc(8.6659 * var(--u));
+    margin-bottom: calc(7.2477 * var(--u));
+    margin-left: 0px;
+    align-self: center;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-12-at-3 {
+    width: 65.6197%;
+    margin-top: calc(416.4905 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(25.601 * var(--u));
+    justify-self: start;
+  }
+
+  .interactive-prompts {
+    width: 80.9018%;
+    margin-top: calc(463.2413 * var(--u));
+    margin-right: calc(-6.5444 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .for-any-assets-with-movement {
+    width: 65.7252%;
+    margin-top: calc(471.238 * var(--u));
+    margin-right: calc(8.7279 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-12-at-4 {
+    width: 65.7207%;
+    margin-top: calc(520.7851 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(25.549 * var(--u));
+    justify-self: start;
+    aspect-ratio: 1 / 0.7;
+  }
+
+  .animation-prompts {
+    width: 80.9018%;
+    margin-top: calc(573.1651 * var(--u));
+    margin-right: calc(-6.5426 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .for-animations-in-the-game {
+    width: 65.7252%;
+    margin-top: calc(581.7669 * var(--u));
+    margin-right: calc(8.6097 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .video-die-up-tutorial {
+    width: 28%;
+    margin-top: calc(646.8228 * var(--u));
+    margin-right: calc(27.5941 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+  }
+
+  .section-4 .stage {
+    min-height: calc(445.4968 * var(--u));
+  }
+
+  .brand-kit {
+    width: 80.9018%;
+    margin-top: calc(12.3918 * var(--u));
+    margin-right: calc(-6.5665 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .i-chose-to-go-in {
+    width: 65.7252%;
+    margin-top: calc(25.7933 * var(--u));
+    margin-right: calc(8.728 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-12-at-5 {
+    width: 65.6144%;
+    margin-top: calc(72.6963 * var(--u));
+    margin-left: calc(16.9445 * var(--u));
+  }
+
+  .start-screens {
+    width: 80.9018%;
+    margin-top: calc(125.1162 * var(--u));
+    margin-right: calc(-6.5665 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .the-start-screen-has-three {
+    width: 65.7252%;
+    margin-top: calc(135.7252 * var(--u));
+    margin-right: calc(8.6098 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-12-at-6 {
+    width: 65.5151%;
+    margin-top: calc(178.9103 * var(--u));
+    margin-left: calc(16.6128 * var(--u));
+  }
+
+  .play-screens {
+    width: 80.9018%;
+    margin-top: calc(229.8638 * var(--u));
+    margin-right: calc(-6.4503 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .the-play-screens-have-big {
+    width: 65.7252%;
+    margin-top: calc(240.7292 * var(--u));
+    margin-right: calc(8.6098 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-12-at-7 {
+    width: 65.5135%;
+    margin-top: calc(288.9022 * var(--u));
+    margin-left: calc(16.8436 * var(--u));
+    aspect-ratio: 1 / 0.6815;
+  }
+
+  .physical-object {
+    width: 80.9018%;
+    margin-top: calc(337.9647 * var(--u));
+    margin-right: calc(-6.5665 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .we-were-also-challenged-with {
+    width: 65.7252%;
+    margin-top: calc(348.3173 * var(--u));
+    margin-right: calc(8.6098 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .screenshot-2026-10-13-at {
+    width: 65.5131%;
+    margin-top: calc(390.3966 * var(--u));
+    margin-right: calc(8.8218 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.6814;
+  }
+
+  .page-nav {
+    margin-top: calc(33.0569 * var(--u));
+    margin-left: calc(4.8017 * var(--u));
+  }
+}

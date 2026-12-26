@@ -1,0 +1,883 @@
+/* Closet page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(39.0625 * var(--u));
+}
+
+.closet {
+  width: 37.0312%;
+  margin-top: calc(6.6419 * var(--u));
+  margin-left: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+}
+
+.closet-is-a-thrifting-app {
+  width: 37.0312%;
+  margin-top: calc(12.0325 * var(--u));
+  margin-left: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.screenshot-2026-05-05-at {
+  width: 7.0736%;
+  margin-top: calc(21.0669 * var(--u));
+  margin-left: calc(18.103 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.9703;
+}
+
+.mobile-app-prototype {
+  width: 12.5%;
+  margin-top: calc(36.0938 * var(--u));
+  margin-left: calc(15.3906 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  text-align: center;
+}
+
+.section-2 .stage {
+  min-height: calc(472.9688 * var(--u));
+}
+
+.deliverable-schedule {
+  width: 45.625%;
+  margin-top: calc(9.1773 * var(--u));
+  margin-left: calc(6.6394 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.brand-system-choose-if-i {
+  width: 37.0312%;
+  margin-top: calc(22.7673 * var(--u));
+  margin-left: calc(6.9507 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.day-1 {
+  width: 37.0312%;
+  margin-top: calc(20.3479 * var(--u));
+  margin-left: calc(7.1558 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+}
+
+.mid-fidelity-wireframes-interviews-with {
+  width: 37.0312%;
+  margin-top: calc(33.783 * var(--u));
+  margin-left: calc(6.9507 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.day-2 {
+  width: 37.0312%;
+  margin-top: calc(31.3611 * var(--u));
+  margin-left: calc(7.1558 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.172 * var(--u));
+}
+
+.user-testing-for-ui-revisions {
+  width: 37.0312%;
+  margin-top: calc(22.7661 * var(--u));
+  margin-right: calc(10.0012 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.day-3 {
+  width: 37.0312%;
+  margin-top: calc(20.3479 * var(--u));
+  margin-right: calc(9.7925 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+}
+
+.revisions-from-user-testing-final {
+  width: 37.0312%;
+  margin-top: calc(33.783 * var(--u));
+  margin-right: calc(10.0012 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.day-4 {
+  width: 37.0312%;
+  margin-top: calc(31.3599 * var(--u));
+  margin-right: calc(9.7913 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.172 * var(--u));
+}
+
+.macbook-pro-16-5 {
+  width: 91.054%;
+  margin-top: calc(48.3765 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6665;
+  object-position: 100% 50%;
+}
+
+.interview-questions {
+  width: 45.625%;
+  margin-top: calc(115.8179 * var(--u));
+  margin-left: calc(6.6358 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.what-is-something-that-you {
+  width: 37.0312%;
+  margin-top: calc(121.2085 * var(--u));
+  margin-left: calc(6.6358 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.jude-arizona-trading-co {
+  width: 45.625%;
+  margin-top: calc(136.7554 * var(--u));
+  margin-left: calc(6.6345 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.he-said-that-he-wanted {
+  width: 37.0312%;
+  margin-top: calc(142.146 * var(--u));
+  margin-left: calc(6.6345 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.olive-wild-man-vintage {
+  width: 45.625%;
+  margin-top: calc(136.7554 * var(--u));
+  margin-right: calc(-0.0708 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.she-said-that-they-want {
+  width: 37.0312%;
+  margin-top: calc(142.146 * var(--u));
+  margin-right: calc(8.523 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.competitor-analysis {
+  width: 45.625%;
+  margin-top: calc(155.7398 * var(--u));
+  margin-left: calc(6.6345 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.group-41 {
+  width: 31.1444%;
+  margin-top: calc(165.896 * var(--u));
+  margin-right: calc(14.4092 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.4017;
+}
+
+.apple-maps {
+  width: 37.0312%;
+  margin-top: calc(183.396 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.563 * var(--u));
+}
+
+.distance-call-website-gift-card {
+  width: 15.2344%;
+  margin-top: calc(187.146 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.what-i-want-to-change {
+  width: 45.625%;
+  margin-top: calc(208.3179 * var(--u));
+  margin-left: calc(6.6345 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.level-of-thrift-store-new {
+  width: 37.0312%;
+  margin-top: calc(214.4116 * var(--u));
+  margin-left: calc(6.6345 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.map-overall-customer-service-rate {
+  width: 15.2344%;
+  margin-top: calc(187.146 * var(--u));
+  margin-left: calc(23.7415 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.google-maps {
+  width: 37.0312%;
+  margin-top: calc(173.8648 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.563 * var(--u));
+}
+
+.group-40 {
+  width: 37.0504%;
+  margin-top: calc(165.896 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.3364;
+}
+
+.directions-gemini-ai-phone-overview {
+  width: 15.2344%;
+  margin-top: calc(187.146 * var(--u));
+  margin-right: calc(30.3198 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.know-before-you-go-star {
+  width: 15.2344%;
+  margin-top: calc(187.146 * var(--u));
+  margin-right: calc(13.2105 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.wireframes {
+  width: 45.625%;
+  margin-top: calc(239.4116 * var(--u));
+  margin-left: calc(6.6345 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.screenshot-2026-05-04-at {
+  width: 81.6973%;
+  margin-top: calc(249.2359 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6156;
+}
+
+.user-testing {
+  width: 45.625%;
+  margin-top: calc(304.3335 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.tasks {
+  width: 37.0312%;
+  margin-top: calc(312.6148 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.563 * var(--u));
+}
+
+.questions {
+  width: 37.0312%;
+  margin-top: calc(312.6148 * var(--u));
+  margin-right: calc(11.8811 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.563 * var(--u));
+}
+
+.sign-up-find-arizona-trading {
+  width: 41.4844%;
+  margin-top: calc(315.9741 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.was-it-easy-to-find {
+  width: 41.4844%;
+  margin-top: calc(315.9741 * var(--u));
+  margin-right: calc(7.4292 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.ava-pluer {
+  width: 37.0312%;
+  margin-top: calc(329.1773 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.563 * var(--u));
+}
+
+.moved-through-the-tasks-pretty {
+  width: 41.4844%;
+  margin-top: calc(332.5366 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.jack-couey {
+  width: 37.0312%;
+  margin-top: calc(344.8804 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(1.563 * var(--u));
+}
+
+.didn-t-have-any-problem {
+  width: 41.4844%;
+  margin-top: calc(348.2398 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.final-design {
+  width: 45.625%;
+  margin-top: calc(359.646 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.n1-login-sign-up-2 {
+  width: 28.125%;
+  margin-top: calc(366.7346 * var(--u));
+  margin-left: calc(6.6321 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.row {
+  display: flex;
+  width: max-content;
+  margin-top: calc(377.3987 * var(--u));
+  align-self: start;
+  justify-self: center;
+}
+
+.screenshot-2026-06-17-at {
+  width: calc(18.3914 * var(--u));
+  margin-top: calc(0.7813 * var(--u));
+  margin-right: calc(10.625 * var(--u));
+  align-self: flex-start;
+  order: 1;
+  aspect-ratio: 1 / 1.9952;
+}
+
+.screenshot-2026-06-17-at-2 {
+  width: calc(18.3915 * var(--u));
+  margin-top: calc(0.7813 * var(--u));
+  margin-right: calc(10.7617 * var(--u));
+  align-self: flex-start;
+  order: 2;
+  aspect-ratio: 1 / 1.9951;
+}
+
+.screenshot-2026-06-17-at-3 {
+  width: calc(18.3915 * var(--u));
+  margin-top: calc(0.7813 * var(--u));
+  align-self: flex-start;
+  order: 3;
+  aspect-ratio: 1 / 1.9951;
+}
+
+.killian-weston {
+  width: 37.0312%;
+  margin-top: calc(329.1773 * var(--u));
+  margin-right: calc(11.8811 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.563 * var(--u));
+}
+
+.thought-arrow-buttons-could-be {
+  width: 41.4844%;
+  margin-top: calc(332.5366 * var(--u));
+  margin-right: calc(7.4292 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.what-i-want-to-add {
+  width: 37.0312%;
+  margin-top: calc(344.8804 * var(--u));
+  margin-right: calc(11.8787 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(1.563 * var(--u));
+}
+
+.make-the-recents-tab-more {
+  width: 41.4844%;
+  margin-top: calc(348.2398 * var(--u));
+  margin-right: calc(7.4268 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-size: calc(0.938 * var(--u));
+}
+
+.n4-view-details-about-thrift {
+  width: 30.4688%;
+  margin-top: calc(421.5002 * var(--u));
+  margin-left: calc(6.853 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.row-2 {
+  display: flex;
+  width: max-content;
+  margin-top: calc(433.1799 * var(--u));
+  align-self: start;
+  justify-self: center;
+}
+
+.screenshot-2026-06-17-at-4 {
+  width: calc(18.3914 * var(--u));
+  margin-top: calc(0.7813 * var(--u));
+  margin-right: calc(10.625 * var(--u));
+  align-self: flex-start;
+  order: 1;
+  aspect-ratio: 1 / 1.9952;
+}
+
+.screenshot-2026-06-17-at-5 {
+  width: calc(18.3915 * var(--u));
+  margin-top: calc(0.7813 * var(--u));
+  margin-right: calc(10.7617 * var(--u));
+  align-self: flex-start;
+  order: 2;
+  aspect-ratio: 1 / 1.9951;
+}
+
+.screenshot-2026-06-17-at-6 {
+  width: calc(18.3915 * var(--u));
+  margin-top: calc(0.7813 * var(--u));
+  align-self: flex-start;
+  order: 3;
+  aspect-ratio: 1 / 1.9951;
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(99.8317 * var(--u));
+  }
+
+  .closet {
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .closet-is-a-thrifting-app {
+    width: 45.2364%;
+    margin-top: calc(20.5809 * var(--u));
+    margin-left: calc(9.7917 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .screenshot-2026-05-05-at {
+    width: 15.2893%;
+    margin-top: calc(51.3221 * var(--u));
+    margin-left: calc(15.5289 * var(--u));
+    aspect-ratio: 1 / 1.9698;
+  }
+
+  .mobile-app-prototype {
+    width: 27.6795%;
+    margin-top: calc(85.0681 * var(--u));
+    margin-left: calc(9.3349 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .section-2 .stage {
+    min-height: calc(892.4559 * var(--u));
+  }
+
+  .deliverable-schedule {
+    width: 76.5545%;
+    margin-top: calc(5.8414 * var(--u));
+    margin-left: calc(6.6346 * var(--u));
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .brand-system-choose-if-i {
+    margin-top: calc(25.4287 * var(--u));
+    margin-left: calc(6.843 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .day-1 {
+    margin-top: calc(20.5489 * var(--u));
+    margin-left: calc(6.843 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .mid-fidelity-wireframes-interviews-with {
+    margin-top: calc(62.528 * var(--u));
+    margin-left: calc(7.6923 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .day-2 {
+    margin-top: calc(57.1434 * var(--u));
+    margin-left: calc(7.6923 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .user-testing-for-ui-revisions {
+    margin-top: calc(25.4287 * var(--u));
+    margin-right: calc(8.2532 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .day-3 {
+    margin-top: calc(20.5489 * var(--u));
+    margin-right: calc(8.2532 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .revisions-from-user-testing-final {
+    margin-top: calc(45.605 * var(--u));
+    margin-right: calc(8.2532 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .day-4 {
+    margin-top: calc(40.1122 * var(--u));
+    margin-right: calc(8.2532 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .macbook-pro-16-5 {
+    margin-top: calc(93.758 * var(--u));
+    margin-left: calc(0.1843 * var(--u));
+  }
+
+  .interview-questions {
+    width: 60.7532%;
+    margin-top: calc(162.7404 * var(--u));
+    margin-left: calc(6.6346 * var(--u));
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .what-is-something-that-you {
+    width: 81.6947%;
+    margin-top: calc(173.2572 * var(--u));
+    margin-left: calc(6.6346 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .jude-arizona-trading-co {
+    margin-top: calc(205.2163 * var(--u));
+    margin-left: calc(4.4672 * var(--u));
+  }
+
+  .he-said-that-he-wanted {
+    width: 43.9543%;
+    margin-top: calc(210.605 * var(--u));
+    margin-left: calc(4.4672 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .olive-wild-man-vintage {
+    margin-top: calc(205.2163 * var(--u));
+    margin-right: calc(2.8045 * var(--u));
+  }
+
+  .she-said-that-they-want {
+    width: 43.9543%;
+    margin-top: calc(210.605 * var(--u));
+    margin-right: calc(4.4752 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .competitor-analysis {
+    width: 65.3045%;
+    margin-top: calc(253.4295 * var(--u));
+    margin-left: calc(6.6226 * var(--u));
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .group-41 {
+    width: 78.6947%;
+    margin-top: calc(270.2524 * var(--u));
+    margin-right: 0px;
+    justify-self: center;
+    aspect-ratio: 1 / 0.4016;
+  }
+
+  .apple-maps {
+    margin-top: calc(342.0673 * var(--u));
+    margin-left: calc(6.6226 * var(--u));
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .distance-call-website-gift-card {
+    width: 40.617%;
+    margin-top: calc(381.4984 * var(--u));
+    margin-left: calc(18.6739 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .what-i-want-to-change {
+    width: 60.7532%;
+    margin-top: calc(431.907 * var(--u));
+    margin-left: calc(6.6226 * var(--u));
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .level-of-thrift-store-new {
+    width: 78.4135%;
+    margin-top: calc(441.843 * var(--u));
+    margin-left: calc(6.6226 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .map-overall-customer-service-rate {
+    width: 34.4631%;
+    margin-top: calc(381.4984 * var(--u));
+    margin-right: calc(11.6827 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .google-maps {
+    margin-top: calc(263.093 * var(--u));
+    margin-left: calc(10.4647 * var(--u));
+    justify-self: start;
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .group-40 {
+    width: 83.5674%;
+    margin-top: calc(349.992 * var(--u));
+    margin-left: 0px;
+    justify-self: center;
+    aspect-ratio: 1 / 0.3363;
+  }
+
+  .directions-gemini-ai-phone-overview {
+    width: 28.8221%;
+    margin-top: calc(310.7292 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(18.6739 * var(--u));
+    justify-self: start;
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .know-before-you-go-star {
+    width: 28.8221%;
+    margin-top: calc(310.7292 * var(--u));
+    margin-right: calc(17.3237 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .wireframes {
+    margin-top: calc(492.2276 * var(--u));
+    margin-left: calc(6.6226 * var(--u));
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .screenshot-2026-05-04-at {
+    margin-top: calc(502.0553 * var(--u));
+    margin-right: calc(0.1322 * var(--u));
+  }
+
+  .user-testing {
+    margin-top: calc(554.0745 * var(--u));
+    margin-left: calc(6.6266 * var(--u));
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .tasks {
+    margin-top: calc(566.3301 * var(--u));
+    margin-left: calc(6.6186 * var(--u));
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .questions {
+    margin-top: calc(595.4327 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(6.6266 * var(--u));
+    justify-self: start;
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .sign-up-find-arizona-trading {
+    width: 78.4175%;
+    margin-top: calc(573.6659 * var(--u));
+    margin-left: calc(6.6186 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .was-it-easy-to-find {
+    width: 74.5713%;
+    margin-top: calc(601.9912 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(6.6186 * var(--u));
+    justify-self: start;
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .ava-pluer {
+    margin-top: calc(654.0425 * var(--u));
+    margin-left: calc(6.6266 * var(--u));
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .moved-through-the-tasks-pretty {
+    width: 74.5713%;
+    margin-top: calc(660.4848 * var(--u));
+    margin-left: calc(6.6186 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .jack-couey {
+    margin-top: calc(678.9784 * var(--u));
+    margin-left: calc(6.6186 * var(--u));
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .didn-t-have-any-problem {
+    width: 74.5713%;
+    margin-top: calc(685.1603 * var(--u));
+    margin-left: calc(6.6186 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .final-design {
+    margin-top: calc(742.4599 * var(--u));
+    margin-left: calc(6.6266 * var(--u));
+    font-size: calc(5.641 * var(--u));
+  }
+
+  .n1-login-sign-up-2 {
+    width: 65.3045%;
+    margin-top: calc(753.6539 * var(--u));
+    margin-left: calc(6.6186 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .row {
+    margin-top: calc(777.1074 * var(--u));
+    margin-right: calc(0.1362 * var(--u));
+  }
+
+  .killian-weston {
+    margin-top: calc(621.4784 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(6.6186 * var(--u));
+    justify-self: start;
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .thought-arrow-buttons-could-be {
+    width: 74.5713%;
+    margin-top: calc(628.0168 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(5.9655 * var(--u));
+    justify-self: start;
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .what-i-want-to-add {
+    width: 50.8774%;
+    margin-top: calc(707.6963 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(6.222 * var(--u));
+    justify-self: start;
+    font-size: calc(3.077 * var(--u));
+  }
+
+  .make-the-recents-tab-more {
+    width: 74.5713%;
+    margin-top: calc(714.1346 * var(--u));
+    margin-right: 0px;
+    margin-left: calc(6.222 * var(--u));
+    justify-self: start;
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .n4-view-details-about-thrift {
+    width: 74.5713%;
+    margin-top: calc(820.7292 * var(--u));
+    margin-left: calc(6.6186 * var(--u));
+    font-size: calc(2.308 * var(--u));
+  }
+
+  .row-2 {
+    margin-top: calc(846.254 * var(--u));
+  }
+}

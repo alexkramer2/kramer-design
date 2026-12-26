@@ -1,0 +1,175 @@
+/* Fearless Inventory page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 {
+  background: rgb(244, 245, 240);
+}
+
+.section-1 .stage {
+  min-height: calc(50.5469 * var(--u));
+}
+
+.fearless-inventory {
+  width: 37.0312%;
+  margin-top: calc(7.1503 * var(--u));
+  margin-left: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.khaladi-brothers-coffee-is-a {
+  width: 37.0312%;
+  margin-top: calc(12.5409 * var(--u));
+  margin-left: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+}
+
+.screenshot-2026-05-11-at {
+  width: 7.3535%;
+  margin-top: calc(25.7294 * var(--u));
+  margin-left: calc(12.3358 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 1.958;
+}
+
+.mobile-app-prototype {
+  width: 12.5%;
+  margin-top: calc(41.9122 * var(--u));
+  margin-left: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(1.172 * var(--u));
+  text-align: center;
+}
+
+.click-1-for-fulfillment-click {
+  width: 12.5%;
+  margin-top: calc(45.271 * var(--u));
+  margin-left: calc(9.7974 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(1.172 * var(--u));
+  text-align: center;
+}
+
+.fearless-inventory-record {
+  width: 23.6987%;
+  margin-top: calc(9.2609 * var(--u));
+  margin-right: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.9987;
+}
+
+.section-2 {
+  background: rgb(244, 245, 240);
+}
+
+.section-2 .stage {
+  min-height: calc(505.3113 * var(--u));
+}
+
+.n2 {
+  width: 84.3497%;
+  margin-top: calc(2.5342 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6487;
+}
+
+.n3 {
+  width: 84.3494%;
+  margin-top: calc(57.4561 * var(--u));
+  margin-right: calc(0.0013 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6486;
+}
+
+.n4 {
+  width: 84.3494%;
+  margin-top: calc(112.1692 * var(--u));
+  margin-right: calc(0.0403 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6486;
+}
+
+.n5 {
+  width: 84.3494%;
+  margin-top: calc(166.8823 * var(--u));
+  margin-right: calc(0.0403 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6486;
+}
+
+.n6 {
+  width: 84.3494%;
+  margin-top: calc(221.5955 * var(--u));
+  margin-right: calc(0.0403 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6486;
+  object-position: 100% 50%;
+}
+
+.wireframes-prototype {
+  width: 37.0312%;
+  margin-top: calc(284.0613 * var(--u));
+  margin-left: calc(7.8052 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.prototype {
+  width: 64.7626%;
+  margin-top: calc(291.9006 * var(--u));
+  margin-right: calc(0.0403 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.5633;
+}
+
+.n7 {
+  width: 84.3494%;
+  margin-top: calc(332.6111 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6486;
+}
+
+.updated-prototype {
+  width: 37.0312%;
+  margin-top: calc(393.2617 * var(--u));
+  margin-left: calc(8.2727 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+}
+
+.prototype-2 {
+  width: 64.762%;
+  margin-top: calc(400.8838 * var(--u));
+  margin-right: calc(0.0013 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.5664;
+}
+
+.brand-system {
+  width: 84.3494%;
+  margin-top: calc(447.2205 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6486;
+}

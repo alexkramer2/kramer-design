@@ -1,0 +1,156 @@
+/* Best one in your row page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 {
+  background: #000;
+}
+
+.section-1 .stage {
+  min-height: calc(41.25 * var(--u));
+}
+
+.the-best-one-in-your {
+  width: 37.0312%;
+  margin-top: calc(1.4081 * var(--u));
+  margin-left: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+  color: #ffffff;
+}
+
+.this-app-helps-family-and {
+  width: 37.0312%;
+  margin-top: calc(6.7987 * var(--u));
+  margin-left: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-size: calc(0.938 * var(--u));
+  color: #ffffff;
+}
+
+.screenshot-2026-05-11-at {
+  width: 17.2571%;
+  margin-top: calc(21.5881 * var(--u));
+  margin-left: calc(10.1697 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.6486;
+}
+
+.desktop-prototype {
+  width: 12.5%;
+  margin-top: calc(36.5601 * var(--u));
+  margin-left: calc(11.9055 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(1.172 * var(--u));
+  color: #ffffff;
+  text-align: center;
+}
+
+.screenshot-2026-05-11-at-2 {
+  width: 7.3535%;
+  margin-top: calc(19.7498 * var(--u));
+  margin-left: calc(39.0576 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 2.0324;
+}
+
+.mobile-prototype {
+  width: 12.5%;
+  margin-top: calc(36.5588 * var(--u));
+  margin-left: calc(36.4844 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(1.172 * var(--u));
+  color: #ffffff;
+  text-align: center;
+}
+
+.lawerence-high-record {
+  width: 23.6987%;
+  margin-top: calc(3.5187 * var(--u));
+  margin-right: calc(9.798 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.9987;
+}
+
+.section-2 {
+  background: #000;
+}
+
+.section-2 .stage {
+  min-height: calc(242.7332 * var(--u));
+}
+
+.wireframes {
+  width: 37.0312%;
+  margin-top: calc(7.3438 * var(--u));
+  margin-left: calc(8.4302 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+  color: #ffffff;
+}
+
+.drawings {
+  width: 79.6597%;
+  margin-top: calc(15.6421 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.6665;
+}
+
+.mobile-prototype-v1 {
+  width: 37.0312%;
+  margin-top: calc(76.5601 * var(--u));
+  margin-left: calc(8.429 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+  color: #ffffff;
+}
+
+.prototype {
+  width: 63.6489%;
+  margin-top: calc(87.6795 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.569;
+}
+
+.desktop-prototype-v1 {
+  width: 37.0312%;
+  margin-top: calc(129.607 * var(--u));
+  margin-left: calc(8.429 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--impact);
+  font-size: calc(3.281 * var(--u));
+  color: #ffffff;
+}
+
+.prototype-2 {
+  width: 63.6487%;
+  margin-top: calc(139.0881 * var(--u));
+  margin-right: calc(0.0013 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.5678;
+}
+
+.guerrilla-testing {
+  width: 79.6594%;
+  margin-top: calc(180.011 * var(--u));
+  margin-right: calc(0.0012 * var(--u));
+  align-self: start;
+  justify-self: center;
+  aspect-ratio: 1 / 0.7705;
+}

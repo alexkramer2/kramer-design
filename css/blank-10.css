@@ -1,0 +1,410 @@
+/* Employ page. Sizes use --u, which is 1% of the layout width. */
+
+.section-1 .stage {
+  min-height: calc(53.8281 * var(--u));
+}
+
+.page-nav {
+  margin-top: calc(2.7344 * var(--u));
+  margin-left: calc(5.365 * var(--u));
+  align-self: start;
+  justify-self: start;
+}
+
+.employ {
+  width: 37.0312%;
+  margin-top: calc(4.2981 * var(--u));
+  margin-left: calc(26.8536 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.employ-is-a-chrome-extension {
+  width: 47.1875%;
+  margin-top: calc(10.4474 * var(--u));
+  margin-left: calc(1.1438 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.download-code-for-extension {
+  width: 16.0994%;
+  margin-top: calc(23.855 * var(--u));
+  margin-left: calc(27.6572 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.9971;
+}
+
+.qr-code-for-download {
+  width: 15.3125%;
+  margin-top: calc(42.5384 * var(--u));
+  margin-left: calc(28.0505 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.https-github-com-alexkramer2-new {
+  width: 31.3281%;
+  margin-top: calc(30.0061 * var(--u));
+  margin-right: calc(15.3863 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.zip-download-link {
+  width: 15.3125%;
+  margin-top: calc(42.5384 * var(--u));
+  margin-right: calc(23.3942 * var(--u));
+  align-self: start;
+  justify-self: end;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+  text-align: center;
+}
+
+.section-2 .stage {
+  min-height: calc(176.4047 * var(--u));
+}
+
+.part-1 {
+  width: 37.0312%;
+  margin-top: calc(6.2506 * var(--u));
+  margin-left: calc(26.8537 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.idea {
+  width: 37.0312%;
+  margin-top: calc(13.5931 * var(--u));
+  margin-left: calc(26.8537 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.this-project-has-two-parts {
+  width: 47.1875%;
+  margin-top: calc(16.6187 * var(--u));
+  margin-left: calc(0.8948 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.frame-2 {
+  width: 58.8516%;
+  margin-top: calc(33.1616 * var(--u));
+  margin-right: calc(14.2944 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 0.5852;
+}
+
+.features {
+  width: 37.0312%;
+  margin-top: calc(72.4225 * var(--u));
+  margin-left: calc(26.8555 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.notifications {
+  width: 37.0312%;
+  margin-top: calc(79.9036 * var(--u));
+  margin-left: calc(26.8555 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.i-designed-this-extension-to {
+  width: 47.1875%;
+  margin-top: calc(82.9284 * var(--u));
+  margin-left: calc(0.896 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.pink-poppy-flowers {
+  width: 28.1814%;
+  margin-top: calc(92.5794 * var(--u));
+  margin-left: calc(26.8555 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.5294;
+}
+
+.matching-quiz {
+  width: 37.0312%;
+  margin-top: calc(110.2942 * var(--u));
+  margin-left: calc(26.8555 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.563 * var(--u));
+  color: #2e1b07;
+}
+
+.when-downloading-the-extension-the {
+  width: 47.1875%;
+  margin-top: calc(113.3185 * var(--u));
+  margin-left: calc(0.896 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+.quiz {
+  width: 43.8599%;
+  margin-top: calc(128.4387 * var(--u));
+  margin-left: calc(26.8561 * var(--u));
+  align-self: start;
+  justify-self: start;
+  aspect-ratio: 1 / 0.5294;
+}
+
+.match-circle {
+  width: 8.3911%;
+  margin-top: calc(135.8527 * var(--u));
+  margin-right: calc(17.0178 * var(--u));
+  align-self: start;
+  justify-self: end;
+  aspect-ratio: 1 / 1;
+}
+
+.next-steps {
+  width: 37.0312%;
+  margin-top: calc(155.1569 * var(--u));
+  margin-left: calc(26.8561 * var(--u));
+  align-self: start;
+  justify-self: start;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(3.281 * var(--u));
+  color: #2e1b07;
+}
+
+.for-part-2-of-the {
+  width: 47.1875%;
+  margin-top: calc(160.6623 * var(--u));
+  margin-left: calc(0.896 * var(--u));
+  align-self: start;
+  justify-self: center;
+  font-size: calc(1.172 * var(--u));
+  color: #2e1b07;
+}
+
+/* Phones */
+@media (max-width: 750px) {
+  .section-1 .stage {
+    min-height: calc(146.859 * var(--u));
+  }
+
+  .employ {
+    width: 80.9018%;
+    margin-top: calc(13.6318 * var(--u));
+    margin-right: calc(-7.7544 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .employ-is-a-chrome-extension {
+    width: 67.7764%;
+    margin-top: calc(25.8292 * var(--u));
+    margin-right: calc(5.3667 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .download-code-for-extension {
+    width: 25.3438%;
+    margin-top: calc(69.8997 * var(--u));
+    margin-right: calc(28.2492 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    aspect-ratio: 1 / 0.997;
+  }
+
+  .qr-code-for-download {
+    width: 37.0103%;
+    margin-top: calc(104.0364 * var(--u));
+    margin-right: calc(22.418 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.037 * var(--u));
+  }
+
+  .https-github-com-alexkramer2-new {
+    width: 64.4451%;
+    margin-top: calc(119.9738 * var(--u));
+    margin-right: calc(8.7 * var(--u));
+    font-size: calc(2.051 * var(--u));
+  }
+
+  .zip-download-link {
+    width: 37.0103%;
+    margin-top: calc(133.1992 * var(--u));
+    margin-right: calc(22.418 * var(--u));
+    font-size: calc(3.037 * var(--u));
+  }
+
+  .section-2 .stage {
+    min-height: calc(531.6974 * var(--u));
+  }
+
+  .part-1 {
+    width: 80.9018%;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .idea {
+    width: 80.9018%;
+    margin-top: calc(19.4872 * var(--u));
+    margin-right: calc(-7.7544 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .this-project-has-two-parts {
+    width: 67.7764%;
+    margin-top: calc(27.3397 * var(--u));
+    margin-right: calc(5.8795 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .frame-2 {
+    width: 67.6621%;
+    margin-top: calc(106.4664 * var(--u));
+    margin-right: calc(5.9977 * var(--u));
+    aspect-ratio: 1 / 0.5851;
+  }
+
+  .features {
+    width: 80.9018%;
+    margin-top: calc(151.3962 * var(--u));
+    margin-right: calc(-7.2436 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .notifications {
+    width: 80.9018%;
+    margin-top: calc(164.2608 * var(--u));
+    margin-right: calc(-7.2436 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .i-designed-this-extension-to {
+    width: 67.7764%;
+    margin-top: calc(172.6703 * var(--u));
+    margin-right: calc(5.8795 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .pink-poppy-flowers {
+    width: 43.7913%;
+    margin-top: calc(219.441 * var(--u));
+    margin-right: calc(17.8726 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+  }
+
+  .matching-quiz {
+    width: 80.9018%;
+    margin-top: calc(249.0664 * var(--u));
+    margin-right: calc(-7.2436 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(4.615 * var(--u));
+  }
+
+  .when-downloading-the-extension-the {
+    width: 67.7764%;
+    margin-top: calc(260.1082 * var(--u));
+    margin-right: calc(5.8795 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+
+  .quiz {
+    width: 68.3378%;
+    margin-top: calc(347.9749 * var(--u));
+    margin-right: calc(5.3185 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+  }
+
+  .match-circle {
+    width: 30.6971%;
+    margin-top: calc(392.5162 * var(--u));
+    margin-right: calc(24.2628 * var(--u));
+  }
+
+  .next-steps {
+    width: 80.9018%;
+    margin-top: calc(436.4364 * var(--u));
+    margin-right: calc(-7.2456 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(6.41 * var(--u));
+  }
+
+  .for-part-2-of-the {
+    width: 67.7764%;
+    margin-top: calc(450.1461 * var(--u));
+    margin-right: calc(5.8795 * var(--u));
+    margin-left: 0px;
+    justify-self: end;
+    font-size: calc(3.59 * var(--u));
+  }
+}
