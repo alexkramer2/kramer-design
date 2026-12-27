@@ -14,14 +14,17 @@ const layers = [...document.querySelectorAll('[data-follow]')];
 if (layers.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   let mouse = { x: innerWidth / 2, y: innerHeight / 2 };
   const follow = () => {
+    if (!layers[0].offsetParent) return; // hidden on phones
     const stage = layers[0].offsetParent.getBoundingClientRect();
     const cx = stage.left + layers[0].offsetLeft + layers[0].offsetWidth / 2;
     const cy = stage.top + layers[0].offsetTop + layers[0].offsetHeight / 2;
     const x = (mouse.x - cx) / Math.max(cx, innerWidth - cx);
     const y = (mouse.y - cy) / Math.max(cy, innerHeight - cy);
+    // Never move a layer past the top of the page, or its tip would be cut off.
+    const highest = 4 - (stage.top + scrollY + layers[0].offsetTop);
     for (const layer of layers) {
       const reach = Number(layer.dataset.follow);
-      layer.style.transform = `translate(${x * reach}px, ${y * reach}px)`;
+      layer.style.transform = `translate(${x * reach}px, ${Math.max(y * reach, highest)}px)`;
     }
   };
   addEventListener('scroll', follow, { passive: true });

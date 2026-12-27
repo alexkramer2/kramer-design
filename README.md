@@ -10,3 +10,5 @@ Portfolio site for www.kramerdesign.org. Plain HTML, CSS and a little JavaScript
 - `originals/`: full-quality images and videos saved from Wix. Kept on this computer only, so back it up.
 
 Preview: run `node preview.mjs`, then open http://127.0.0.1:4173
+
+Before publishing a change to CSS or JS: run `node version.mjs`, so visitors get the new file instead of an old saved copy.
