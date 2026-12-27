@@ -28,8 +28,9 @@ body {
   text-size-adjust: 100%;
 }
 
-/* Anything placed past the page edge is cut off instead of causing sideways scrolling */
-.site-header, main { overflow: clip; }
+/* Anything placed past the page's sides is cut off instead of causing sideways scrolling.
+   Only sideways: the home page K moves up over the header and must stay whole. */
+.site-header, main { overflow-x: clip; }
 
 /* Layout: everything in a section shares one grid cell and is placed with margins */
 
@@ -168,7 +169,7 @@ body {
   .hover-grow:hover { transform: scale(1.03); }
 }
 
-[data-follow] { transition: transform 0.5s ease-out; }
+[data-follow] { transition: transform 0.5s ease-out; pointer-events: none; }
 
 @keyframes spin { from { transform: rotate(-360deg); } to { transform: rotate(0); } }
 
