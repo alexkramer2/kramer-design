@@ -273,59 +273,6 @@
   aspect-ratio: 1 / 0.7825;
 }
 
-.section-5 .stage {
-  min-height: calc(54.9206 * var(--u));
-}
-
-.closet {
-  width: 34.6851%;
-  margin-top: calc(15.2234 * var(--u));
-  margin-left: calc(4.8609 * var(--u));
-  align-self: start;
-  justify-self: start;
-  font-family: var(--plex);
-  font-weight: 700;
-  font-size: calc(3.516 * var(--u));
-  color: #2e1b07;
-}
-
-.closet-is-a-thrifting-app {
-  width: 34.6851%;
-  margin-top: calc(21.543 * var(--u));
-  margin-left: calc(4.8609 * var(--u));
-  align-self: start;
-  justify-self: start;
-  font-size: calc(1.406 * var(--u));
-  color: #2e1b07;
-}
-
-.see-more-4 {
-  width: 32.4976%;
-  margin-top: calc(35.8581 * var(--u));
-  margin-left: calc(4.8609 * var(--u));
-  align-self: start;
-  justify-self: start;
-  font-weight: 700;
-  font-size: calc(1.719 * var(--u));
-  color: #ac8a43;
-}
-
-.project-in-progress {
-  width: 35.8093%;
-  margin-right: calc(13.9698 * var(--u));
-  align-self: center;
-  justify-self: end;
-  aspect-ratio: 1 / 0.6665;
-}
-
-.project-in-progress-2 {
-  width: 22.6849%;
-  align-self: center;
-  justify-self: center;
-  aspect-ratio: 1 / 1;
-  display: none;
-}
-
 .section-6 .stage {
   min-height: calc(54.9206 * var(--u));
 }
@@ -363,21 +310,12 @@
   color: #ac8a43;
 }
 
-.logo-2 {
-  width: 23.5828%;
-  margin-right: calc(20.083 * var(--u));
-  margin-bottom: calc(0.8918 * var(--u));
+.video-employ {
+  width: 54.751%;
+  margin-right: calc(1.7798 * var(--u));
   align-self: center;
   justify-self: end;
-  aspect-ratio: 1 / 1;
-}
-
-.project-in-progress-3 {
-  width: 22.6849%;
-  align-self: center;
-  justify-self: center;
-  aspect-ratio: 1 / 1;
-  display: none;
+  aspect-ratio: 1 / 0.7825;
 }
 
 /* Phones */
@@ -632,50 +570,8 @@
     justify-self: center;
   }
 
-  .section-5 .stage {
-    min-height: calc(129.2348 * var(--u));
-  }
-
-  .closet {
-    width: 80.9455%;
-    margin-top: calc(18.0369 * var(--u));
-    margin-left: calc(9.0626 * var(--u));
-    font-size: calc(7.179 * var(--u));
-  }
-
-  .closet-is-a-thrifting-app {
-    width: 80.9495%;
-    margin-top: calc(30.5148 * var(--u));
-    margin-right: calc(0.8654 * var(--u));
-    margin-left: 0px;
-    justify-self: center;
-    font-size: calc(3.779 * var(--u));
-  }
-
-  .see-more-4 {
-    width: 80.8854%;
-    margin-top: calc(118.4215 * var(--u));
-    margin-left: 0px;
-    justify-self: center;
-    font-size: calc(4.615 * var(--u));
-    text-align: center;
-  }
-
-  .project-in-progress {
-    width: 42.5666%;
-    display: none;
-  }
-
-  .project-in-progress-2 {
-    width: 66.234%;
-    margin-top: calc(70.7532 * var(--u));
-    align-self: start;
-    aspect-ratio: 1 / 0.6665;
-    display: block;
-  }
-
   .section-6 .stage {
-    min-height: calc(129.2348 * var(--u));
+    min-height: calc(167.0433 * var(--u));
   }
 
   .employ {
@@ -696,24 +592,18 @@
 
   .see-more-5 {
     width: 80.8854%;
-    margin-top: calc(118.4215 * var(--u));
+    margin-top: calc(155.0562 * var(--u));
     margin-left: 0px;
     justify-self: center;
     font-size: calc(4.615 * var(--u));
     text-align: center;
   }
 
-  .logo-2 {
-    width: 42.5666%;
-    aspect-ratio: 1 / 0.6665;
-    display: none;
-  }
-
-  .project-in-progress-3 {
-    width: 66.234%;
-    margin-top: calc(70.7532 * var(--u));
+  .video-employ {
+    width: 96.7875%;
+    margin-top: calc(72.0792 * var(--u));
+    margin-right: 0px;
     align-self: start;
-    aspect-ratio: 1 / 0.6665;
-    display: block;
+    justify-self: center;
   }
 }

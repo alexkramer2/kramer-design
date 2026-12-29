@@ -37,7 +37,11 @@ if (layers.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
 
 // Click a video (or press Enter/Space on it) to pause or play.
 for (const video of document.querySelectorAll('.video')) {
-  const toggle = () => (video.paused ? video.play() : video.pause());
+  const toggle = () => {
+    video.toggleAttribute('data-stopped', !video.paused);
+    if (video.paused) video.play();
+    else video.pause();
+  };
   video.addEventListener('click', toggle);
   video.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') {
@@ -45,6 +49,18 @@ for (const video of document.querySelectorAll('.video')) {
       toggle();
     }
   });
+}
+
+// Videos marked data-play-in-view load and play only while on screen, unless you paused them.
+const playInView = document.querySelectorAll('[data-play-in-view]');
+if (playInView.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) target.pause();
+      else if (!target.hasAttribute('data-stopped')) target.play().catch(() => {});
+    }
+  }, { threshold: 0.25 });
+  for (const video of playInView) observer.observe(video);
 }
 
 // Side menu: highlight the section you are in.
