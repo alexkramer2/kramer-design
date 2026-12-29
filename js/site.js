@@ -35,6 +35,85 @@ if (layers.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   });
 }
 
+// "See More" buttons: the pill is pulled toward the mouse and springs back when the mouse leaves.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const PULL = 0.28; // how far the pill moves, as a share of the mouse's distance from the center
+  const LABEL = 0.12; // how much further the words move than the pill
+  const REACH = 2; // how far away the button feels the mouse, in button heights
+  const STIFFNESS = 290;
+  const DAMPING = 13.5; // lower is bouncier
+  for (const button of document.querySelectorAll('.pull-button')) {
+    const top = button.querySelector('.pull-top');
+    const label = button.querySelector('.pull-label');
+    const pos = { x: 0, y: 0 };
+    const speed = { x: 0, y: 0 };
+    let target = { x: 0, y: 0 };
+    let last = 0;
+    let running = false;
+    const frame = (now) => {
+      // Small fixed steps keep the spring the same on slow and fast screens.
+      let left = Math.min((now - last) / 1000, 0.05);
+      last = now;
+      while (left > 0) {
+        const dt = Math.min(left, 0.004);
+        for (const axis of ['x', 'y']) {
+          speed[axis] += ((target[axis] - pos[axis]) * STIFFNESS - speed[axis] * DAMPING) * dt;
+          pos[axis] += speed[axis] * dt;
+        }
+        left -= dt;
+      }
+      const moving = ['x', 'y'].some(
+        (axis) => Math.abs(target[axis] - pos[axis]) > 0.0005 || Math.abs(speed[axis]) > 0.01,
+      );
+      if (!moving) Object.assign(pos, target);
+      top.style.transform = `translate(${pos.x * PULL}px, ${pos.y * PULL}px)`;
+      label.style.transform = `translate(${pos.x * LABEL}px, ${pos.y * LABEL}px)`;
+      if (moving) requestAnimationFrame(frame);
+      else running = false;
+    };
+    const pullTo = (x, y) => {
+      target = { x, y };
+      if (running) return;
+      running = true;
+      last = performance.now();
+      requestAnimationFrame(frame);
+    };
+    const release = () => {
+      if (!button.classList.contains('is-pulled')) return;
+      button.classList.remove('is-pulled');
+      pullTo(0, 0);
+    };
+    const limit = (value, most) => Math.max(-most, Math.min(most, value));
+    let mouse = null;
+    const feel = () => {
+      if (!mouse) return;
+      const box = button.getBoundingClientRect();
+      const x = mouse.x - box.left - box.width / 2;
+      const y = mouse.y - box.top - box.height / 2;
+      const gap = Math.hypot(
+        Math.max(0, Math.abs(x) - box.width / 2),
+        Math.max(0, Math.abs(y) - box.height / 2),
+      );
+      const strength = 1 - gap / (box.height * REACH); // full on the button, fading to nothing
+      if (strength <= 0) return release();
+      button.classList.add('is-pulled');
+      pullTo(limit(x, box.width * 0.6) * strength, limit(y, box.height * 0.7) * strength);
+    };
+    addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'touch') return;
+      mouse = { x: e.clientX, y: e.clientY };
+      feel();
+    });
+    addEventListener('scroll', feel, { passive: true });
+    const forget = () => {
+      mouse = null;
+      release();
+    };
+    root.addEventListener('pointerleave', forget); // the mouse left the window
+    addEventListener('pageshow', forget); // coming back with the Back button
+  }
+}
+
 // Click a video (or press Enter/Space on it) to pause or play.
 for (const video of document.querySelectorAll('.video')) {
   const toggle = () => {

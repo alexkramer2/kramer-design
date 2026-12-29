@@ -143,7 +143,7 @@
 
 .die-up {
   width: 39.9194%;
-  margin-top: calc(12.2937 * var(--u));
+  margin-top: calc(14.1293 * var(--u));
   margin-left: calc(7.0654 * var(--u));
   align-self: start;
   justify-self: start;
@@ -155,7 +155,7 @@
 
 .die-up-is-a-mobile {
   width: 34.6851%;
-  margin-top: calc(23.3899 * var(--u));
+  margin-top: calc(20.4488 * var(--u));
   margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
@@ -172,15 +172,52 @@
   aspect-ratio: 1 / 0.7034;
 }
 
+/* "See More" buttons. The dark pill is pulled toward the mouse (js/site.js) and uncovers the rings
+   underneath. Everything is in em: 1em is 12px in the Figma design, so font-size sets the scale. */
+
+.pull-button {
+  position: relative;
+  width: 6.1667em;
+  height: 2.75em;
+  border-radius: 1.375em;
+  font-family: var(--plex);
+  font-weight: 700;
+  font-size: calc(1.172 * var(--u));
+  line-height: 1;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pull-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../images/see-more-under.svg") center / 100% 100% no-repeat;
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+
+.pull-button.is-pulled::before { opacity: 1; }
+.pull-button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+.pull-top {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: inherit;
+  background: #1e160b;
+  color: #fff;
+}
+
+.pull-label { white-space: nowrap; }
+
 .see-more {
-  width: 32.4976%;
-  margin-top: calc(36.1304 * var(--u));
+  margin-top: calc(31.1087 * var(--u));
   margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
-  font-weight: 700;
-  font-size: calc(1.719 * var(--u));
-  color: #ac8a43;
 }
 
 .section-3 .stage {
@@ -188,8 +225,10 @@
 }
 
 .volt-smart-soccer-ball {
+  position: relative;
+  z-index: 1; /* the title is a little wider than its column; keep it above the video */
   width: 39.9194%;
-  margin-top: calc(12.2937 * var(--u));
+  margin-top: calc(15.4565 * var(--u));
   margin-left: calc(7.0654 * var(--u));
   align-self: start;
   justify-self: start;
@@ -209,7 +248,7 @@
 
 .volt-is-a-smart-soccer {
   width: 34.6851%;
-  margin-top: calc(23.3899 * var(--u));
+  margin-top: calc(21.776 * var(--u));
   margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
@@ -218,14 +257,10 @@
 }
 
 .see-more-2 {
-  width: 32.4976%;
-  margin-top: calc(36.1304 * var(--u));
+  margin-top: calc(36.0915 * var(--u));
   margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
-  font-weight: 700;
-  font-size: calc(1.719 * var(--u));
-  color: #ac8a43;
 }
 
 .section-4 .stage {
@@ -255,14 +290,10 @@
 }
 
 .see-more-3 {
-  width: 32.4976%;
   margin-top: calc(35.9741 * var(--u));
   margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
-  font-weight: 700;
-  font-size: calc(1.719 * var(--u));
-  color: #ac8a43;
 }
 
 .video-fit {
@@ -279,8 +310,8 @@
 
 .employ {
   width: 34.6851%;
-  margin-top: calc(15.2234 * var(--u));
-  margin-left: calc(4.8609 * var(--u));
+  margin-top: calc(12.8408 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
   font-family: var(--plex);
@@ -291,8 +322,8 @@
 
 .employ-is-a-chrome-extension {
   width: 34.6851%;
-  margin-top: calc(21.543 * var(--u));
-  margin-left: calc(4.8609 * var(--u));
+  margin-top: calc(19.1603 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
   font-size: calc(1.406 * var(--u));
@@ -300,14 +331,10 @@
 }
 
 .see-more-5 {
-  width: 32.4976%;
-  margin-top: calc(40.6 * var(--u));
-  margin-left: calc(4.8609 * var(--u));
+  margin-top: calc(37.1314 * var(--u));
+  margin-left: calc(7.0655 * var(--u));
   align-self: start;
   justify-self: start;
-  font-weight: 700;
-  font-size: calc(1.719 * var(--u));
-  color: #ac8a43;
 }
 
 .video-employ {
@@ -320,6 +347,8 @@
 
 /* Phones */
 @media (max-width: 750px) {
+  .pull-button { font-size: calc(4.1 * var(--u)); }
+
   .section-1 .stage {
     min-height: calc(164.9599 * var(--u));
   }
@@ -454,12 +483,12 @@
   }
 
   .section-2 .stage {
-    min-height: calc(166.4664 * var(--u));
+    min-height: calc(139.5834 * var(--u));
   }
 
   .die-up {
     width: 80.9455%;
-    margin-top: calc(18.6979 * var(--u));
+    margin-top: calc(17.6444 * var(--u));
     margin-right: calc(10.2003 * var(--u));
     margin-left: 0px;
     justify-self: end;
@@ -468,7 +497,7 @@
 
   .die-up-is-a-mobile {
     width: 80.9495%;
-    margin-top: calc(31.0818 * var(--u));
+    margin-top: calc(29.6074 * var(--u));
     margin-right: calc(1.3382 * var(--u));
     margin-left: 0px;
     justify-self: center;
@@ -477,27 +506,24 @@
 
   .video-die-up {
     width: 96.5563%;
-    margin-top: calc(60.9736 * var(--u));
+    margin-top: calc(52.4398 * var(--u));
     margin-right: 0px;
     justify-self: center;
   }
 
   .see-more {
-    width: 80.7893%;
-    margin-top: calc(152.7285 * var(--u));
+    margin-top: calc(127.5963 * var(--u));
     margin-left: 0px;
     justify-self: center;
-    font-size: calc(4.615 * var(--u));
-    text-align: center;
   }
 
   .section-3 .stage {
-    min-height: calc(170.8253 * var(--u));
+    min-height: calc(175.6912 * var(--u));
   }
 
   .volt-smart-soccer-ball {
     width: 80.9455%;
-    margin-top: calc(18.6979 * var(--u));
+    margin-top: calc(17.6444 * var(--u));
     margin-right: calc(10.2003 * var(--u));
     margin-left: 0px;
     justify-self: end;
@@ -506,7 +532,7 @@
 
   .video-volt {
     width: 114.115%;
-    margin-top: calc(68.8182 * var(--u));
+    margin-top: calc(67.1694 * var(--u));
     margin-right: 0px;
     margin-left: calc(-7.4767 * var(--u));
     align-self: start;
@@ -515,7 +541,7 @@
 
   .volt-is-a-smart-soccer {
     width: 80.9495%;
-    margin-top: calc(31.0818 * var(--u));
+    margin-top: calc(29.6074 * var(--u));
     margin-right: calc(1.3382 * var(--u));
     margin-left: 0px;
     justify-self: center;
@@ -523,12 +549,9 @@
   }
 
   .see-more-2 {
-    width: 80.7893%;
-    margin-top: calc(158.113 * var(--u));
+    margin-top: calc(163.7041 * var(--u));
     margin-left: 0px;
     justify-self: center;
-    font-size: calc(4.615 * var(--u));
-    text-align: center;
   }
 
   .section-4 .stage {
@@ -554,12 +577,9 @@
   }
 
   .see-more-3 {
-    width: 80.9776%;
     margin-top: calc(155.0562 * var(--u));
     margin-left: 0px;
     justify-self: center;
-    font-size: calc(4.615 * var(--u));
-    text-align: center;
   }
 
   .video-fit {
@@ -571,19 +591,19 @@
   }
 
   .section-6 .stage {
-    min-height: calc(181.7433 * var(--u));
+    min-height: calc(176.8631 * var(--u));
   }
 
   .employ {
     width: 80.9455%;
-    margin-top: calc(18.0369 * var(--u));
+    margin-top: calc(17.6444 * var(--u));
     margin-left: calc(9.0626 * var(--u));
     font-size: calc(7.179 * var(--u));
   }
 
   .employ-is-a-chrome-extension {
     width: 80.9495%;
-    margin-top: calc(30.5148 * var(--u));
+    margin-top: calc(29.6074 * var(--u));
     margin-right: calc(0.8654 * var(--u));
     margin-left: 0px;
     justify-self: center;
@@ -591,17 +611,14 @@
   }
 
   .see-more-5 {
-    width: 80.8854%;
-    margin-top: calc(169.7562 * var(--u));
+    margin-top: calc(164.876 * var(--u));
     margin-left: 0px;
     justify-self: center;
-    font-size: calc(4.615 * var(--u));
-    text-align: center;
   }
 
   .video-employ {
     width: 96.7875%;
-    margin-top: calc(86.7792 * var(--u));
+    margin-top: calc(81.899 * var(--u));
     margin-right: 0px;
     align-self: start;
     justify-self: center;
